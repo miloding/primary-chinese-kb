@@ -1,0 +1,210 @@
+﻿entry_id,book,unit,lesson_id,lesson_order,lesson,lesson_title,entry_order,table,requirement,blue_new_pronunciation,character,pronunciation,meaning,word_1,word_1_pinyin,word_1_origin,word_1_target_pronunciation,word_1_relation,word_1_later_characters,word_2,word_2_pinyin,word_2_origin,word_2_target_pronunciation,word_2_relation,word_2_later_characters,word_count,word_status,exception_note,usage_note,edition_status,data_version
+5A-R-0001,5A,1,5A-L01,1,第1课,桂花雨​,1,recognition,recognize,false,箩,luó,用竹篾编成、底部较方的盛物器具,箩筐,luó kuāng,常用补充,luó,同音,筐,竹箩,zhú luó,常用补充,luó,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0002,5A,1,5A-L01,1,第1课,桂花雨​,2,recognition,recognize,false,杭,háng,本课杭州地名用字,,,,,,,,,,,,,0,exception,杭本课属地名相关；杭州、苏杭是地名，不借专名凑普通词。,杭本课属地名相关；杭州、苏杭是地名，不借专名凑普通词。,archived_revised_edition,V1.4_20261204
+5A-R-0003,5A,1,5A-L02,2,第2课,落花生,1,recognition,recognize,false,亩,mǔ,土地面积单位，一市亩约合六百六十七平方米,亩产,mǔ chǎn,常用补充,mǔ,同音,,田亩,tián mǔ,常用补充,mǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0004,5A,1,5A-L02,2,第2课,落花生,2,recognition,recognize,false,吩,fēn,吩咐指口头交代、嘱咐,吩咐,fēn fu,本课词语表,fēn,同音,,,,,,,,1,exception,吩咐为主要常用词；吩示等少见，不强补。,吩咐为主要常用词；吩示等少见，不强补。,archived_revised_edition,V1.4_20261204
+5A-R-0005,5A,1,5A-L02,2,第2课,落花生,3,recognition,recognize,false,榨,zhà,挤压物体取出汁液等,榨油,zhà yóu,常用补充,zhà,同音,,榨汁,zhà zhī,常用补充,zhà,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0006,5A,1,5A-L02,2,第2课,落花生,4,recognition,recognize,false,榴,liú,石榴名称用字，一种果树或果实,石榴,shí liu,本课正文,liu,词中轻声，单字保留教材本音,,榴莲,liú lián,常用补充,liú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0007,5A,1,5A-L03,3,第3课,珍珠鸟,1,recognition,recognize,false,悉,xī,熟悉指了解得清楚；也有全部之义,熟悉,shú xī,本课正文,xī,同音,,悉心,xī xīn,常用补充,xī,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0008,5A,1,5A-L03,3,第3课,珍珠鸟,2,recognition,recognize,false,雏,chú,幼小的鸟,雏鸟,chú niǎo,常用补充,chú,同音,,鸡雏,jī chú,常用补充,chú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0009,5A,1,5A-L03,3,第3课,珍珠鸟,3,recognition,recognize,false,哟,yō,表示惊讶等语气的叹词,哎哟,āi yō,常用补充,yō,同音,,,,,,,,1,exception,哎哟可保留；哟嗬等有叹词组合和标音差异，暂不作第二词。,哎哟可保留；哟嗬等有叹词组合和标音差异，暂不作第二词。,archived_revised_edition,V1.4_20261204
+5A-R-0010,5A,1,5A-L03,3,第3课,珍珠鸟,4,recognition,recognize,false,嚓,cā,形容物体摩擦等发出的短促声音,嚓嚓,cā cā,常用补充,cā cā,同音,,,,,,,,1,exception,嚓cā可用嚓嚓；咔嚓常为kā chā，不能用异读替代本课cā。,嚓cā可用嚓嚓；咔嚓常为kā chā，不能用异读替代本课cā。,archived_revised_edition,V1.4_20261204
+5A-R-0011,5A,1,5A-L03,3,第3课,珍珠鸟,5,recognition,recognize,false,嗒,dā,形容脚步等的声音,嗒嗒,dā dā,常用补充,dā dā,同音,,吧嗒,bā da,常用补充,da,词中轻声，单字保留教材本音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0012,5A,1,5A-L03,3,第3课,珍珠鸟,6,recognition,recognize,false,抚,fǔ,用手轻轻地摸；也指安慰,抚摸,fǔ mō,常用补充,fǔ,同音,,安抚,ān fǔ,常用补充,fǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0013,5A,1,5A-L03,3,第3课,珍珠鸟,7,recognition,recognize,false,陪,péi,与人共同活动、在旁照顾,陪伴,péi bàn,常用补充,péi,同音,,陪同,péi tóng,常用补充,péi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0014,5A,1,5A-L03,3,第3课,珍珠鸟,8,recognition,recognize,false,睑,jiǎn,眼皮,眼睑,yǎn jiǎn,本课正文,jiǎn,同音,,,,,,,,1,exception,眼睑可用；上眼睑为部位细分，睑板是解剖术语，是否分计需协商。,眼睑可用；上眼睑为部位细分，睑板是解剖术语，是否分计需协商。,archived_revised_edition,V1.4_20261204
+5A-R-0015,5A,1,5A-L03,3,第3课,珍珠鸟,9,recognition,recognize,false,泻,xiè,液体向下流；流泻在文中比喻情感自然流露,流泻,liú xiè,本课正文,xiè,同音,,倾泻,qīng xiè,常用补充,xiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0016,5A,2,5A-L04,4,第4课,冀中的地道战,1,recognition,recognize,false,侵,qīn,进入别人的领土或损害别人权益,侵略,qīn lüè,常用补充,qīn,同音,,侵入,qīn rù,常用补充,qīn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0017,5A,2,5A-L04,4,第4课,冀中的地道战,2,recognition,recognize,false,碉,diāo,碉堡名称用字，一种防御建筑,碉堡,diāo bǎo,常用补充,diāo,同音,,碉楼,diāo lóu,常用补充,diāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0018,5A,2,5A-L04,4,第4课,冀中的地道战,3,recognition,new_pronunciation,true,任,rén,本课任丘地名用字；也作姓氏,,,,,,,,,,,,,0,exception,任rén为姓；任务、任意为rèn，不以人名凑数。,任rén为姓；任务、任意为rèn，不以人名凑数。,archived_revised_edition,V1.4_20261204
+5A-R-0019,5A,2,5A-L04,4,第4课,冀中的地道战,4,recognition,recognize,false,丘,qiū,小山、土堆,山丘,shān qiū,常用补充,qiū,同音,,沙丘,shā qiū,常用补充,qiū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0020,5A,2,5A-L04,4,第4课,冀中的地道战,5,recognition,recognize,false,搁,gē,放置；也指暂时停下来,搁置,gē zhì,常用补充,gē,同音,,搁浅,gē qiǎn,常用补充,gē,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0021,5A,2,5A-L04,4,第4课,冀中的地道战,6,recognition,recognize,false,拐,guǎi,改变方向、转弯,拐弯,guǎi wān,本课词语表,guǎi,同音,,拐角,guǎi jiǎo,常用补充,guǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0022,5A,2,5A-L04,4,第4课,冀中的地道战,7,recognition,recognize,false,岔,chà,分支、分出去的路,岔道,chà dào,常用补充,chà,同音,,岔路,chà lù,常用补充,chà,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0023,5A,2,5A-L05,5,第5课,将相和,1,recognition,recognize,false,璧,bì,中间有孔的扁圆形玉器,完璧归赵,wán bì guī zhào,本课正文,bì,同音,,玉璧,yù bì,常用补充,bì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0024,5A,2,5A-L05,5,第5课,将相和,2,recognition,recognize,false,臣,chén,古代君主手下的官员,大臣,dà chén,本课词语表,chén,同音,,臣子,chén zi,常用补充,chén,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0025,5A,2,5A-L05,5,第5课,将相和,3,recognition,recognize,false,冠,guān,帽子；怒发冲冠形容非常愤怒,怒发冲冠,nù fà chōng guān,常用补充,guān,同音,,王冠,wáng guān,常用补充,guān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0026,5A,2,5A-L05,5,第5课,将相和,4,recognition,new_pronunciation,true,强,qiǎng,强迫、勉强地做,强逼,qiǎng bī,常用补充,qiǎng,同音,逼,勉强,miǎn qiǎng,常用补充,qiǎng,同音,勉,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0027,5A,2,5A-L05,5,第5课,将相和,5,recognition,recognize,false,允,yǔn,答应、许可,允诺,yǔn nuò,本课词语表,yǔn,同音,,允许,yǔn xǔ,常用补充,yǔn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0028,5A,2,5A-L05,5,第5课,将相和,6,recognition,recognize,false,罪,zuì,违法行为或过错,请罪,qǐng zuì,本课正文,zuì,同音,,犯罪,fàn zuì,常用补充,zuì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0029,5A,2,5A-L05,5,第5课,将相和,7,recognition,recognize,false,廉,lián,本课廉颇姓名用字；也指不贪财、价格低,廉洁,lián jié,常用补充,lián,同音,,廉价,lián jià,常用补充,lián,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0030,5A,2,5A-L05,5,第5课,将相和,8,recognition,recognize,false,御,yù,抵挡；也指驾车或与帝王有关,抵御,dǐ yù,常用补充,yù,同音,,防御,fáng yù,常用补充,yù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0031,5A,2,5A-L05,5,第5课,将相和,9,recognition,recognize,false,辞,cí,推辞、拒绝；也指言语,推辞,tuī cí,本课词语表,cí,同音,,辞别,cí bié,常用补充,cí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0032,5A,2,5A-L05,5,第5课,将相和,10,recognition,recognize,false,擅,shàn,擅自指不经允许而自行做事；也指长于,擅自,shàn zì,常用补充,shàn,同音,,擅长,shàn cháng,常用补充,shàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0033,5A,2,5A-L05,5,第5课,将相和,11,recognition,recognize,false,缶,fǒu,古代盛水、酒等的瓦器，也可敲击发声,击缶,jī fǒu,本课正文,fǒu,同音,,,,,,,,1,exception,击缶是现有用词；陶缶为材质器物描述，缶乐属古乐，不把古名物强作高频词。,击缶是现有用词；陶缶为材质器物描述，缶乐属古乐，不把古名物强作高频词。,archived_revised_edition,V1.4_20261204
+5A-R-0034,5A,2,5A-L05,5,第5课,将相和,12,recognition,recognize,false,拒,jù,不接受、抵挡,拒绝,jù jué,本课词语表,jù,同音,,抗拒,kàng jù,常用补充,jù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0035,5A,2,5A-L05,5,第5课,将相和,13,recognition,recognize,false,卿,qīng,古代的一种官职或对人的敬称,上卿,shàng qīng,本课正文,qīng,同音,,公卿,gōng qīng,常用补充,qīng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0036,5A,2,5A-L05,5,第5课,将相和,14,recognition,new_pronunciation,true,削,xuē,减去、减弱,削弱,xuē ruò,常用补充,xuē,同音,,削减,xuē jiǎn,常用补充,xuē,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0037,5A,2,5A-L06,6,第6课,什么比猎豹的速度更快,1,recognition,recognize,false,鸵,tuó,鸵鸟名称用字，一种善跑的大型鸟,鸵鸟,tuó niǎo,本课正文,tuó,同音,,鸵鸟蛋,tuó niǎo dàn,常用补充,tuó,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0038,5A,2,5A-L06,6,第6课,什么比猎豹的速度更快,2,recognition,new_pronunciation,true,冠,guàn,冠军指比赛的第一名,冠军,guàn jūn,本课词语表,guàn,同音,,夺冠,duó guàn,常用补充,guàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0039,5A,2,5A-L06,6,第6课,什么比猎豹的速度更快,3,recognition,recognize,false,隼,sǔn,一类猛禽，善飞行和捕食,游隼,yóu sǔn,本课正文,sǔn,同音,,鹰隼,yīng sǔn,常用补充,sǔn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0040,5A,2,5A-L06,6,第6课,什么比猎豹的速度更快,4,recognition,recognize,false,瀚,hàn,浩瀚指广大无边,浩瀚,hào hàn,本课正文,hàn,同音,,瀚海,hàn hǎi,主Agent复审补充词,,同本课目标音,,2,two_words,,常见文学书面词，可指广阔沙漠等；五年级需释义，不冒称口语高频。,archived_revised_edition,V1.4_20261204
+5A-R-0041,5A,2,5A-L06,6,第6课,什么比猎豹的速度更快,5,recognition,recognize,false,啸,xiào,发出高而长的声音,呼啸,hū xiào,本课正文,xiào,同音,,啸叫,xiào jiào,常用补充,xiào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0042,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,1,recognition,recognize,false,曼,màn,本课诺曼底号船名用字；也形容姿态柔美,曼妙,màn miào,常用补充,màn,同音,,轻歌曼舞,qīng gē màn wǔ,常用补充,màn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0043,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,2,recognition,recognize,false,敦,dūn,本课南安普敦地名用字；也指诚恳、厚道,敦厚,dūn hòu,常用补充,dūn,同音,,敦促,dūn cù,常用补充,dūn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0044,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,3,recognition,recognize,false,弥,mí,充满；也指补足,弥漫,mí màn,本课词语表,mí,同音,,弥补,mí bǔ,常用补充,mí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0045,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,4,recognition,recognize,false,玛,mǎ,本课玛丽号船名用字；玛瑙是一种玉石,玛瑙,mǎ nǎo,常用补充,mǎ,同音,瑙,,,,,,,1,exception,玛瑙可用；玛莎等为人名，玛咖为较专门植物/商品词，不强补。,玛瑙可用；玛莎等为人名，玛咖为较专门植物/商品词，不强补。,archived_revised_edition,V1.4_20261204
+5A-R-0046,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,5,recognition,recognize,false,剖,pōu,破开、分开,剖开,pōu kāi,常用补充,pōu,同音,,解剖,jiě pōu,常用补充,pōu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0047,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,6,recognition,recognize,false,裸,luǒ,身体或物体没有遮盖,半裸,bàn luǒ,本课正文,luǒ,同音,,裸露,luǒ lù,常用补充,luǒ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0048,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,7,recognition,recognize,false,呛,qiāng,液体误入气管引起咳嗽；文中把火炉被海水淹没比作人呛水,呛水,qiāng shuǐ,常用补充,qiāng,同音,,呛咳,qiāng ké,常用补充,qiāng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0049,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,8,recognition,recognize,false,艇,tǐng,较小的船,救生艇,jiù shēng tǐng,本课正文,tǐng,同音,,快艇,kuài tǐng,常用补充,tǐng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0050,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,9,recognition,recognize,false,秩,zhì,次序、条理,秩序,zhì xù,常用补充,zhì,同音,,秩序井然,zhì xù jǐng rán,常用补充,zhì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0051,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,10,recognition,recognize,false,嘈,cáo,声音杂乱、喧闹,嘈杂,cáo zá,常用补充,cáo,同音,杂,,,,,,,1,exception,嘈杂可用；嘈嘈为文学拟声词，暂留协作，不能加声任意造词。,嘈杂可用；嘈嘈为文学拟声词，暂留协作，不能加声任意造词。,archived_revised_edition,V1.4_20261204
+5A-R-0052,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,11,recognition,recognize,false,祸,huò,灾难、不幸的事,灾祸,zāi huò,常用补充,huò,同音,,祸害,huò hài,常用补充,huò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0053,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,12,recognition,recognize,false,殴,ōu,打人,殴打,ōu dǎ,常用补充,ōu,同音,,斗殴,dòu ōu,常用补充,ōu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0054,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,13,recognition,recognize,false,岗,gǎng,岗位，担任工作的地方或职责,岗位,gǎng wèi,本课词语表,gǎng,同音,,站岗,zhàn gǎng,常用补充,gǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0055,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,14,recognition,recognize,false,宰,zǎi,掌管、决定；也指屠杀牲畜,主宰,zhǔ zǎi,本课正文,zǎi,同音,,宰相,zǎi xiàng,常用补充,zǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0056,5A,2,5A-L07,7,第7课,“诺曼底号”遇难记,15,recognition,recognize,false,遣,qiǎn,派出、打发；消遣指用活动打发时间,派遣,pài qiǎn,常用补充,qiǎn,同音,,消遣,xiāo qiǎn,常用补充,qiǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0057,5A,3,5A-L08,8,第8课,猎人海力布​,1,recognition,recognize,false,酬,chóu,答谢、报答,酬谢,chóu xiè,本课词语表,chóu,同音,,报酬,bào chóu,常用补充,chóu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0058,5A,3,5A-L08,8,第8课,猎人海力布​,2,recognition,recognize,false,禽,qín,鸟类,飞禽,fēi qín,本课正文,qín,同音,,家禽,jiā qín,常用补充,qín,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0059,5A,3,5A-L08,8,第8课,猎人海力布​,3,recognition,recognize,false,塌,tā,倒下、塌陷,倒塌,dǎo tā,常用补充,tā,同音,,塌陷,tā xiàn,常用补充,tā,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0060,5A,3,5A-L09,9,第9课,牛郎织女（一）​,1,recognition,recognize,false,嫂,sǎo,哥哥的妻子，也用于称呼年纪较大的已婚女性,嫂子,sǎo zi,本课正文,sǎo,同音,,大嫂,dà sǎo,常用补充,sǎo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0061,5A,3,5A-L09,9,第9课,牛郎织女（一）​,2,recognition,recognize,false,恳,kěn,真诚、诚恳,恳求,kěn qiú,常用补充,kěn,同音,,诚恳,chéng kěn,常用补充,kěn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0062,5A,3,5A-L09,9,第9课,牛郎织女（一）​,3,recognition,recognize,false,筛,shāi,用网状器具分出粗细；也指该器具,筛子,shāi zi,常用补充,shāi,同音,,筛选,shāi xuǎn,常用补充,shāi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0063,5A,3,5A-L09,9,第9课,牛郎织女（一）​,4,recognition,recognize,false,咧,liě,嘴向两边张开,咧嘴,liě zuǐ,常用补充,liě,同音,,咧开,liě kāi,常用补充,liě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0064,5A,3,5A-L09,9,第9课,牛郎织女（一）​,5,recognition,recognize,false,歹,dǎi,坏，与好相对,好歹,hǎo dǎi,本课正文,dǎi,同音,,歹徒,dǎi tú,常用补充,dǎi,同音,徒,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0065,5A,3,5A-L09,9,第9课,牛郎织女（一）​,6,recognition,recognize,false,罕,hǎn,少见；稀罕也表示珍惜、喜爱,稀罕,xī han,本课词语表,han,词中轻声，单字保留教材本音,,罕见,hǎn jiàn,常用补充,hǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0066,5A,3,5A-L09,9,第9课,牛郎织女（一）​,7,recognition,recognize,false,惯,guàn,习以为常；也指纵容,习惯,xí guàn,常用补充,guàn,同音,,惯例,guàn lì,常用补充,guàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0067,5A,3,5A-L09,9,第9课,牛郎织女（一）​,8,recognition,recognize,false,纱,shā,稀疏、较薄的纺织品,轻纱,qīng shā,常用补充,shā,同音,,纱布,shā bù,常用补充,shā,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0068,5A,3,5A-L09,9,第9课,牛郎织女（一）​,9,recognition,recognize,false,梭,suō,织布时引纬线的工具；也形容来回穿行,梭子,suō zi,常用补充,suō,同音,,穿梭,chuān suō,常用补充,suō,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0069,5A,3,5A-L09,9,第9课,牛郎织女（一）​,10,recognition,recognize,false,监,jiān,监狱是关押罪犯的地方；也指监督、看守,监狱,jiān yù,常用补充,jiān,同音,,监视,jiān shì,常用补充,jiān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0070,5A,3,5A-L09,9,第9课,牛郎织女（一）​,11,recognition,recognize,false,狱,yù,关押犯人的处所；也指案件,监狱,jiān yù,常用补充,yù,同音,,牢狱,láo yù,常用补充,yù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0071,5A,3,5A-L09,9,第9课,牛郎织女（一）​,12,recognition,recognize,false,酿,niàng,发酵制造酒等；酿成也指逐渐造成某结果,酿酒,niàng jiǔ,常用补充,niàng,同音,,酿成,niàng chéng,常用补充,niàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0072,5A,3,5A-L09,9,第9课,牛郎织女（一）​,13,recognition,recognize,false,瞌,kē,瞌睡指困倦、想睡,瞌睡,kē shuì,常用补充,kē,同音,,瞌睡虫,kē shuì chóng,常用补充,kē,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0073,5A,3,5A-L09,9,第9课,牛郎织女（一）​,14,recognition,new_pronunciation,true,落,là,遗漏、忘带,落下,là xià,常用补充,là,同音,,丢三落四,diū sān là sì,常用补充,là,同音,丢,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0074,5A,3,5A-L10,10,第10课,牛郎织女（二）​,1,recognition,recognize,false,俭,jiǎn,节省、不浪费,勤俭,qín jiǎn,常用补充,jiǎn,同音,,俭朴,jiǎn pǔ,常用补充,jiǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0075,5A,3,5A-L10,10,第10课,牛郎织女（二）​,2,recognition,recognize,false,偎,wēi,亲热地靠近、贴近,依偎,yī wēi,常用补充,wēi,同音,,偎依,wēi yī,主Agent复审补充词,,同本课目标音,,2,two_words,,亲密地靠着，规范书面词，与依偎分别是成词的词形。,archived_revised_edition,V1.4_20261204
+5A-R-0076,5A,3,5A-L10,10,第10课,牛郎织女（二）​,3,recognition,recognize,false,珊,shān,珊瑚名称用字，一类海洋生物或其石灰质骨骼,珊瑚,shān hú,常用补充,shān,同音,,珊瑚虫,shān hú chóng,常用补充,shān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0077,5A,3,5A-L10,10,第10课,牛郎织女（二）​,4,recognition,recognize,false,瑚,hú,珊瑚名称用字,珊瑚,shān hú,常用补充,hú,同音,,珊瑚虫,shān hú chóng,常用补充,hú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0078,5A,3,5A-L10,10,第10课,牛郎织女（二）​,5,recognition,recognize,false,礁,jiāo,水中或水边的岩石,礁石,jiāo shí,常用补充,jiāo,同音,,暗礁,àn jiāo,常用补充,jiāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0079,5A,3,5A-L10,10,第10课,牛郎织女（二）​,6,recognition,recognize,false,筐,kuāng,竹篾、柳条等编成的盛物器具,竹筐,zhú kuāng,常用补充,kuāng,同音,,箩筐,luó kuāng,常用补充,kuāng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0080,5A,3,5A-L10,10,第10课,牛郎织女（二）​,7,recognition,recognize,false,拗,niù,固执、不肯听从,执拗,zhí niù,常用补充,niù,同音,,拗不过,niù bu guò,常用补充,niù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0081,5A,4,5A-L11,11,第11课,古诗三首​,1,recognition,recognize,false,乃,nǎi,诗中指才；也有是、甚至等用法,乃至,nǎi zhì,常用补充,nǎi,同音,,乃是,nǎi shì,常用补充,nǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0082,5A,4,5A-L11,11,第11课,古诗三首​,2,recognition,recognize,false,邸,dǐ,诗题中指旅店；也指高级官员的住宅,府邸,fǔ dǐ,常用补充,dǐ,同音,,官邸,guān dǐ,常用补充,dǐ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0083,5A,4,5A-L11,11,第11课,古诗三首​,3,recognition,recognize,false,熏,xūn,烟、气味等接触物体；文中指暖风使人陶醉,熏陶,xūn táo,常用补充,xūn,同音,,熏肉,xūn ròu,常用补充,xūn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0084,5A,4,5A-L11,11,第11课,古诗三首​,4,recognition,recognize,false,亥,hài,十二地支的末一位，用于纪时、纪年,亥时,hài shí,常用补充,hài,同音,,,,,,,,1,exception,亥时可用；辛亥为干支纪年名称，需协商是否纳入文化词，不能混孩、该。,亥时可用；辛亥为干支纪年名称，需协商是否纳入文化词，不能混孩、该。,archived_revised_edition,V1.4_20261204
+5A-R-0085,5A,4,5A-L11,11,第11课,古诗三首​,5,recognition,recognize,false,龚,gōng,本课诗人龚自珍的姓氏,,,,,,,,,,,,,0,exception,龚为姓；龚某等不是普通词。,龚为姓；龚某等不是普通词。,archived_revised_edition,V1.4_20261204
+5A-R-0086,5A,4,5A-L11,11,第11课,古诗三首​,6,recognition,recognize,false,恃,shì,依靠、仗着,自恃,zì shì,常用补充,shì,同音,,有恃无恐,yǒu shì wú kǒng,常用补充,shì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0087,5A,4,5A-L12,12,第12课,少年中国说（节选）​,1,recognition,recognize,false,潜,qián,隐藏在水下或暗中进行,潜龙,qián lóng,常用补充,qián,同音,,潜水,qián shuǐ,常用补充,qián,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0088,5A,4,5A-L12,12,第12课,少年中国说（节选）​,2,recognition,recognize,false,渊,yuān,深水潭、深处,深渊,shēn yuān,常用补充,yuān,同音,,渊博,yuān bó,常用补充,yuān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0089,5A,4,5A-L12,12,第12课,少年中国说（节选）​,3,recognition,recognize,false,惶,huáng,恐惧、不安,惶恐,huáng kǒng,常用补充,huáng,同音,,惊惶,jīng huáng,常用补充,huáng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0090,5A,4,5A-L12,12,第12课,少年中国说（节选）​,4,recognition,recognize,false,胎,tāi,人、动物的幼体在母体内的阶段；初胎比喻花蕾开始形成,胎儿,tāi ér,常用补充,tāi,同音,,轮胎,lún tāi,常用补充,tāi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0091,5A,4,5A-L12,12,第12课,少年中国说（节选）​,5,recognition,recognize,false,履,lǚ,踩、踏；也有实行之义,履行,lǚ xíng,常用补充,lǚ,同音,,履历,lǚ lì,常用补充,lǚ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0092,5A,4,5A-L12,12,第12课,少年中国说（节选）​,6,recognition,recognize,false,疆,jiāng,地域、边界,边疆,biān jiāng,常用补充,jiāng,同音,,疆土,jiāng tǔ,常用补充,jiāng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0093,5A,4,5A-L13,13,第13课,圆明园的毁灭​,1,recognition,recognize,false,估,gū,大致推算、判断,不可估量,bù kě gū liáng,本课词语表,gū,同音,,估计,gū jì,常用补充,gū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0094,5A,4,5A-L13,13,第13课,圆明园的毁灭​,2,recognition,recognize,false,玲,líng,玲珑形容精巧；也形容声音清脆,玲珑,líng lóng,常用补充,líng,同音,,玲珑剔透,líng lóng tī tòu,常用补充,líng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0095,5A,4,5A-L13,13,第13课,圆明园的毁灭​,3,recognition,recognize,false,珑,lóng,玲珑的组成字，形容精巧美好,玲珑,líng lóng,常用补充,lóng,同音,,玲珑剔透,líng lóng tī tòu,常用补充,lóng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0096,5A,4,5A-L13,13,第13课,圆明园的毁灭​,4,recognition,recognize,false,剔,tī,剔透形容明澈、精巧；也指挑除,玲珑剔透,líng lóng tī tòu,常用补充,tī,同音,,剔除,tī chú,常用补充,tī,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0097,5A,4,5A-L13,13,第13课,圆明园的毁灭​,5,recognition,recognize,false,澜,lán,较大的波浪；本课安澜园名称用字,波澜,bō lán,常用补充,lán,同音,,波澜壮阔,bō lán zhuàng kuò,常用补充,lán,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0098,5A,4,5A-L13,13,第13课,圆明园的毁灭​,6,recognition,recognize,false,瑶,yáo,美玉、美好；瑶台原指传说中用玉建的台,瑶台,yáo tái,常用补充,yáo,同音,,瑶族,yáo zú,常用补充,yáo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0099,5A,4,5A-L13,13,第13课,圆明园的毁灭​,7,recognition,recognize,false,烬,jìn,物体烧过后剩下的东西,灰烬,huī jìn,本课正文,jìn,同音,,余烬,yú jìn,常用补充,jìn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0100,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,1,recognition,recognize,false,蓄,xù,留着、积存,蓄须,xù xū,本课正文,xù,同音,,积蓄,jī xù,常用补充,xù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0101,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,2,recognition,recognize,false,剃,tì,用刀等刮去毛发,剃须,tì xū,常用补充,tì,同音,,剃头,tì tóu,常用补充,tì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0102,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,3,recognition,recognize,false,租,zū,付钱借用房屋、物品等,租界,zū jiè,常用补充,zū,同音,,租房,zū fáng,常用补充,zū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0103,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,4,recognition,recognize,false,纠,jiū,缠绕、纠正,纠缠,jiū chán,常用补充,jiū,同音,缠,纠正,jiū zhèng,常用补充,jiū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0104,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,5,recognition,new_pronunciation,true,要,yāo,强求、索取,要求,yāo qiú,常用补充,yāo,同音,求,要挟,yāo xié,常用补充,yāo,同音,挟,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0105,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,6,recognition,recognize,false,斩,zhǎn,砍、劈断,斩钉截铁,zhǎn dīng jié tiě,常用补充,zhǎn,同音,,斩断,zhǎn duàn,常用补充,zhǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0106,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,7,recognition,recognize,false,烫,tàng,温度高，使皮肤疼痛；也指用热力处理物体,滚烫,gǔn tàng,本课正文,tàng,同音,,发烫,fā tàng,常用补充,tàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0107,5A,4,5A-L14,14,第14课,梅兰芳蓄须明志​,8,recognition,recognize,false,妄,wàng,不合理、没有根据地,妄想,wàng xiǎng,常用补充,wàng,同音,,狂妄,kuáng wàng,常用补充,wàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0108,5A,5,5A-L15,15,第15课,太阳​,1,recognition,recognize,false,殖,zhí,繁衍、生长,繁殖,fán zhí,本课词语表,zhí,同音,,养殖,yǎng zhí,常用补充,zhí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0109,5A,5,5A-L15,15,第15课,太阳​,2,recognition,recognize,false,炭,tàn,木材等燃烧后制成的可燃固体,煤炭,méi tàn,本课词语表,tàn,同音,,木炭,mù tàn,常用补充,tàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0110,5A,5,5A-L15,15,第15课,太阳​,3,recognition,recognize,false,疗,liáo,医治,治疗,zhì liáo,本课词语表,liáo,同音,,疗养,liáo yǎng,常用补充,liáo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0111,5A,5,5A-L16,16,第16课,金字塔​,1,recognition,recognize,false,埃,āi,本课埃及地名用字；尘埃指细小的尘土,尘埃,chén āi,常用补充,āi,同音,,,,,,,,1,exception,尘埃可用；埃及为地名，埃作长度单位较专门，埃尘少见。,尘埃可用；埃及为地名，埃作长度单位较专门，埃尘少见。,archived_revised_edition,V1.4_20261204
+5A-R-0112,5A,5,5A-L16,16,第16课,金字塔​,2,recognition,recognize,false,狭,xiá,宽度小、范围窄,狭长,xiá cháng,本课词语表,xiá,同音,,狭窄,xiá zhǎi,常用补充,xiá,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0113,5A,5,5A-L16,16,第16课,金字塔​,3,recognition,recognize,false,甬,yǒng,甬道指两边有墙或遮挡物的通道,甬道,yǒng dào,常用补充,yǒng,同音,,,,,,,,1,exception,甬道可用；甬路为建筑园林书面词，暂列候选，宁波简称甬不拿地名凑数。,甬道可用；甬路为建筑园林书面词，暂列候选，宁波简称甬不拿地名凑数。,archived_revised_edition,V1.4_20261204
+5A-R-0114,5A,5,5A-L16,16,第16课,金字塔​,4,recognition,recognize,false,黏,nián,能把物体粘在一起的性质,黏合,nián hé,常用补充,nián,同音,,黏土,nián tǔ,常用补充,nián,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0115,5A,6,5A-L17,17,第17课,慈母情深​,1,recognition,recognize,false,篇,piān,文章或用于文章等的量词,长篇,cháng piān,本课词语表,piān,同音,,篇章,piān zhāng,常用补充,piān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0116,5A,6,5A-L17,17,第17课,慈母情深​,2,recognition,recognize,false,魄,pò,魂魄、精神；失魂落魄形容惊慌失常,失魂落魄,shī hún luò pò,本课正文,pò,同音,,魄力,pò lì,常用补充,pò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0117,5A,6,5A-L17,17,第17课,慈母情深​,3,recognition,recognize,false,怂,sǒng,怂恿指鼓动别人去做某事,怂恿,sǒng yǒng,本课词语表,sǒng,同音,,,,,,,,1,exception,怂恿可用；怂包为贬称，不作为小学普通补词。,怂恿可用；怂包为贬称，不作为小学普通补词。,archived_revised_edition,V1.4_20261204
+5A-R-0118,5A,6,5A-L17,17,第17课,慈母情深​,4,recognition,recognize,false,恿,yǒng,怂恿的组成字，指鼓动,怂恿,sǒng yǒng,本课词语表,yǒng,同音,,,,,,,,1,exception,恿主要用于怂恿，不生造组合。,恿主要用于怂恿，不生造组合。,archived_revised_edition,V1.4_20261204
+5A-R-0119,5A,6,5A-L17,17,第17课,慈母情深​,5,recognition,recognize,false,抑,yì,压下、控制,压抑,yā yì,本课词语表,yì,同音,,抑制,yì zhì,常用补充,yì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0120,5A,6,5A-L17,17,第17课,慈母情深​,6,recognition,recognize,false,颓,tuí,精神不振、衰败,颓败,tuí bài,常用补充,tuí,同音,,颓废,tuí fèi,常用补充,tuí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0121,5A,6,5A-L17,17,第17课,慈母情深​,7,recognition,recognize,false,纫,rèn,缝纫指用针线把布等缝合,缝纫机,féng rèn jī,本课正文,rèn,同音,,缝纫,féng rèn,本课正文,rèn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0122,5A,6,5A-L17,17,第17课,慈母情深​,8,recognition,recognize,false,噪,zào,声音杂乱、喧闹,噪声,zào shēng,本课词语表,zào,同音,,噪音,zào yīn,常用补充,zào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0123,5A,6,5A-L17,17,第17课,慈母情深​,9,recognition,recognize,false,惫,bèi,十分疲乏,疲惫,pí bèi,本课正文,bèi,同音,,疲惫不堪,pí bèi bù kān,常用补充,bèi,同音,堪,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0124,5A,6,5A-L17,17,第17课,慈母情深​,10,recognition,recognize,false,兜,dōu,口袋；也指包住或绕行,衣兜,yī dōu,本课正文,dōu,同音,,兜风,dōu fēng,常用补充,dōu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0125,5A,6,5A-L17,17,第17课,慈母情深​,11,recognition,recognize,false,械,xiè,本义工具装置；本课机械形容动作像机器一样连续、反复,机械,jī xiè,本课词语表,xiè,同音,,器械,qì xiè,常用补充,xiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0126,5A,6,5A-L17,17,第17课,慈母情深​,12,recognition,recognize,false,权,quán,权利、权限；也指权衡,权利,quán lì,本课词语表,quán,同音,,权力,quán lì,常用补充,quán,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0127,5A,6,5A-L18,18,第18课,父爱之舟,1,recognition,recognize,false,茧,jiǎn,某些昆虫吐丝结成、包裹蛹的外壳；也指皮肤磨厚的部分,蚕茧,cán jiǎn,常用补充,jiǎn,同音,,老茧,lǎo jiǎn,常用补充,jiǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0128,5A,6,5A-L18,18,第18课,父爱之舟,2,recognition,recognize,false,栈,zhàn,客栈是供旅客住宿的地方；也指用木架成的通道,客栈,kè zhàn,本课正文,zhàn,同音,,栈桥,zhàn qiáo,常用补充,zhàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0129,5A,6,5A-L18,18,第18课,父爱之舟,3,recognition,recognize,false,冤,yuān,无辜受委屈或遭受不应有的待遇,冤枉,yuān wang,常用补充,yuān,同音,,冤案,yuān àn,常用补充,yuān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0130,5A,6,5A-L18,18,第18课,父爱之舟,4,recognition,recognize,false,枉,wǎng,白白地、徒然；冤枉钱是不应花的钱,冤枉,yuān wang,常用补充,wang,词中轻声，单字保留教材本音,,枉费,wǎng fèi,常用补充,wǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0131,5A,6,5A-L18,18,第18课,父爱之舟,5,recognition,recognize,false,跷,qiāo,把脚或手等抬起；高跷是一种踩着走的长木棍,高跷,gāo qiāo,本课正文,qiāo,同音,,跷跷板,qiāo qiāo bǎn,常用补充,qiāo qiāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0132,5A,6,5A-L18,18,第18课,父爱之舟,6,recognition,recognize,false,僻,pì,偏远、不常见,偏僻,piān pì,本课正文,pì,同音,,僻静,pì jìng,常用补充,pì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0133,5A,6,5A-L18,18,第18课,父爱之舟,7,recognition,recognize,false,迪,dí,启发、引导,启迪,qǐ dí,本课词语表,dí,同音,,迪斯科,dí sī kē,常用补充,dí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0134,5A,6,5A-L18,18,第18课,父爱之舟,8,recognition,recognize,false,撩,liāo,提起、掀起,撩起,liāo qǐ,常用补充,liāo,同音,,撩开,liāo kāi,常用补充,liāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0135,5A,6,5A-L18,18,第18课,父爱之舟,9,recognition,recognize,false,嫁,jià,女子结婚；也指移到别处,出嫁,chū jià,本课正文,jià,同音,,嫁接,jià jiē,常用补充,jià,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0136,5A,6,5A-L18,18,第18课,父爱之舟,10,recognition,recognize,false,缴,jiǎo,交付、交出,缴费,jiǎo fèi,常用补充,jiǎo,同音,,缴纳,jiǎo nà,常用补充,jiǎo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0137,5A,6,5A-L18,18,第18课,父爱之舟,11,recognition,recognize,false,锡,xī,本课无锡地名用字；也指一种金属,锡纸,xī zhǐ,常用补充,xī,同音,,锡器,xī qì,常用补充,xī,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0138,5A,6,5A-L18,18,第18课,父爱之舟,12,recognition,recognize,false,嘲,cháo,讥笑、取笑,嘲笑,cháo xiào,常用补充,cháo,同音,,嘲讽,cháo fěng,常用补充,cháo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0139,5A,6,5A-L18,18,第18课,父爱之舟,13,recognition,recognize,false,鲁,lǔ,本课鲁迅姓氏用字；也指粗野、不细致,粗鲁,cū lǔ,常用补充,lǔ,同音,,鲁莽,lǔ mǎng,常用补充,lǔ,同音,莽,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0140,5A,6,5A-L18,18,第18课,父爱之舟,14,recognition,recognize,false,篷,péng,用来遮挡风雨、日晒的覆盖物,乌篷船,wū péng chuán,本课正文,péng,同音,,帐篷,zhàng péng,常用补充,péng,同音,帐,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0141,5A,6,5A-L19,19,第19课,航天员写给孩子的信,1,recognition,recognize,false,涟,lián,涟漪指细小的水波；文中比喻内心的波动,涟涟,lián lián,本课既有校订文字命中,,同本课目标音,,涟漪,lián yī,常用补充,lián,同音,,2,two_words,,规范书面叠词，多形容泪水不断，五年级需举例说明。,archived_revised_edition,V1.4_20261204
+5A-R-0142,5A,6,5A-L19,19,第19课,航天员写给孩子的信,2,recognition,recognize,false,漪,yī,涟漪的组成字，指细小水波,涟漪,lián yī,常用补充,yī,同音,,,,,,,,1,exception,涟漪可用；清漪等偏少见文学表达，不强补。,涟漪可用；清漪等偏少见文学表达，不强补。,archived_revised_edition,V1.4_20261204
+5A-R-0143,5A,6,5A-L19,19,第19课,航天员写给孩子的信,3,recognition,recognize,false,谅,liàng,体谅、宽恕,原谅,yuán liàng,本课正文,liàng,同音,,体谅,tǐ liàng,常用补充,liàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0144,5A,6,5A-L19,19,第19课,航天员写给孩子的信,4,recognition,recognize,false,铠,kǎi,铠甲，古代护身的战衣；文中比喻支撑自己的力量,铠甲,kǎi jiǎ,常用补充,kǎi,同音,,,,,,,,1,exception,铠甲可用；铁铠/重铠为材质或类型描述，板铠为军事术语，暂不强补。,铠甲可用；铁铠/重铠为材质或类型描述，板铠为军事术语，暂不强补。,archived_revised_edition,V1.4_20261204
+5A-R-0145,5A,6,5A-L19,19,第19课,航天员写给孩子的信,5,recognition,recognize,false,肋,lèi,胸部两侧的部位；软肋在文中比喻心中柔软、易受影响之处,软肋,ruǎn lèi,本课正文,lèi,同音,,肋骨,lèi gǔ,常用补充,lèi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0146,5A,6,5A-L19,19,第19课,航天员写给孩子的信,6,recognition,recognize,false,赴,fù,前往、去参加,奔赴,bēn fù,本课正文,fù,同音,,赴约,fù yuē,常用补充,fù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0147,5A,6,5A-L19,19,第19课,航天员写给孩子的信,7,recognition,recognize,false,辰,chén,星辰指天上的星；也用于表示时日,星辰,xīng chén,本课正文,chén,同音,,时辰,shí chén,常用补充,chén,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0148,5A,6,5A-L19,19,第19课,航天员写给孩子的信,8,recognition,recognize,false,凯,kǎi,凯旋指胜利归来；凯有胜利之意,凯旋,kǎi xuán,常用补充,kǎi,同音,,凯歌,kǎi gē,常用补充,kǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0149,5A,6,5A-L19,19,第19课,航天员写给孩子的信,9,recognition,recognize,false,姥,lǎo,姥姥、姥爷等亲属称谓用字,姥姥,lǎo lao,本课正文,lǎo lao,词中轻声，单字保留教材本音,,姥爷,lǎo ye,本课正文,lǎo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0150,5A,6,5A-L19,19,第19课,航天员写给孩子的信,10,recognition,recognize,false,淖,nào,泥淖指烂泥坑；文中比喻困境,泥淖,ní nào,本课正文,nào,同音,,,,,,,,1,exception,泥淖可用；淖尔为蒙古语地名成分，不作普通补词。,泥淖可用；淖尔为蒙古语地名成分，不作普通补词。,archived_revised_edition,V1.4_20261204
+5A-R-0151,5A,6,5A-L19,19,第19课,航天员写给孩子的信,11,recognition,recognize,false,尚,shàng,尚未指还没有；也指崇尚、高尚,尚未,shàng wèi,常用补充,shàng,同音,,高尚,gāo shàng,常用补充,shàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0152,5A,6,5A-L19,19,第19课,航天员写给孩子的信,12,recognition,recognize,false,憾,hàn,心中感到缺憾、不满足,遗憾,yí hàn,本课正文,hàn,同音,,缺憾,quē hàn,常用补充,hàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0153,5A,6,5A-L20,20,语文园地6,语文园地6,1,recognition,recognize,false,孝,xiào,对父母长辈敬爱、尽心奉养,父慈子孝,fù cí zǐ xiào,本课词语表,xiào,同音,,孝敬,xiào jìng,常用补充,xiào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0154,5A,6,5A-L20,20,语文园地6,语文园地6,2,recognition,recognize,false,喻,yù,比方、说明；也指知道、明白,家喻户晓,jiā yù hù xiǎo,本课词语表,yù,同音,,比喻,bǐ yù,常用补充,yù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0155,5A,6,5A-L20,20,语文园地6,语文园地6,3,recognition,recognize,false,躁,zào,急、不安定,心浮气躁,xīn fú qì zào,本课词语表,zào,同音,,急躁,jí zào,常用补充,zào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0156,5A,6,5A-L20,20,语文园地6,语文园地6,4,recognition,recognize,false,泣,qì,流泪、低声哭,如泣如诉,rú qì rú sù,本课词语表,qì,同音,,哭泣,kū qì,常用补充,qì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0157,5A,6,5A-L20,20,语文园地6,语文园地6,5,recognition,recognize,false,弛,chí,放松、不紧绷,一张一弛,yī zhāng yī chí,本课词语表,chí,同音,,松弛,sōng chí,常用补充,chí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0158,5A,6,5A-L20,20,语文园地6,语文园地6,6,recognition,recognize,false,卑,bēi,低下；不卑不亢指既不自卑也不高傲,不卑不亢,bù bēi bù kàng,本课词语表,bēi,同音,,自卑,zì bēi,常用补充,bēi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0159,5A,6,5A-L20,20,语文园地6,语文园地6,7,recognition,recognize,false,亢,kàng,高；不卑不亢中的亢指高傲,不卑不亢,bù bēi bù kàng,本课词语表,kàng,同音,,高亢,gāo kàng,常用补充,kàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0160,5A,6,5A-L20,20,语文园地6,语文园地6,8,recognition,recognize,false,赋,fù,本课赋是一种古代文体，讲究铺陈描述；也有给予之义,诗词歌赋,shī cí gē fù,本课词语表,fù,同音,,赋予,fù yǔ,常用补充,fù,同音,予,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0161,5A,7,5A-L21,21,第20课,古诗三首​,1,recognition,recognize,false,暝,míng,天色昏暗，傍晚,,,,,,,,,,,,,0,exception,暝是古语天黑义；暝色、薄暝均偏少见文学词，不能用形近冥想替代。,暝是古语天黑义；暝色、薄暝均偏少见文学词，不能用形近冥想替代。,archived_revised_edition,V1.4_20261204
+5A-R-0162,5A,7,5A-L21,21,第20课,古诗三首​,2,recognition,recognize,false,浣,huàn,洗，尤其指洗衣,浣洗,huàn xǐ,常用补充,huàn,同音,,浣熊,huàn xióng,常用补充,huàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0163,5A,7,5A-L21,21,第20课,古诗三首​,3,recognition,recognize,false,愈,yù,更、更加；也有病好之义,愈发,yù fā,常用补充,yù,同音,,痊愈,quán yù,常用补充,yù,同音,痊,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0164,5A,7,5A-L21,21,第20课,古诗三首​,4,recognition,recognize,false,酥,sū,诗中指酥油，形容春雨细润；也指松软易碎,酥油,sū yóu,本课正文,sū,同音,,酥软,sū ruǎn,常用补充,sū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0165,5A,7,5A-L22,22,第21课,第一场雪​,1,recognition,recognize,false,凛,lǐn,寒冷；也有严肃之义,凛冽,lǐn liè,常用补充,lǐn,同音,,凛然,lǐn rán,常用补充,lǐn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0166,5A,7,5A-L22,22,第21课,第一场雪​,2,recognition,recognize,false,冽,liè,寒冷、清冷,凛冽,lǐn liè,常用补充,liè,同音,,清冽,qīng liè,常用补充,liè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0167,5A,7,5A-L22,22,第21课,第一场雪​,3,recognition,recognize,false,咯,gē,咯吱形容物体受压等发出的声音,咯吱,gē zhī,本课正文,gē,同音,,咯噔,gē dēng,常用补充,gē,同音,噔,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0168,5A,7,5A-L22,22,第21课,第一场雪​,4,recognition,recognize,false,吱,zhī,形容细小的叫声或发声,咯吱,gē zhī,本课正文,zhī,同音,,吱声,zhī shēng,常用补充,zhī,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0169,5A,7,5A-L22,22,第21课,第一场雪​,5,recognition,recognize,false,屑,xiè,细碎的东西；也指值得,碎屑,suì xiè,常用补充,xiè,同音,,不屑,bù xiè,常用补充,xiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0170,5A,7,5A-L22,22,第21课,第一场雪​,6,recognition,recognize,false,瑞,ruì,吉祥的,瑞雪,ruì xuě,本课词语表,ruì,同音,,祥瑞,xiáng ruì,常用补充,ruì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0171,5A,7,5A-L22,22,第21课,第一场雪​,7,recognition,recognize,false,谚,yàn,民间流传、表达经验的简练语句,农谚,nóng yàn,本课正文,yàn,同音,,谚语,yàn yǔ,常用补充,yàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0172,5A,7,5A-L22,22,第21课,第一场雪​,8,recognition,recognize,false,馒,mán,馒头的组成字，一种面食,馒头,mán tou,常用补充,mán,同音,,馒头片,mán tou piàn,常用补充,mán,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0173,5A,7,5A-L23,23,第22课,白鹭​,1,recognition,recognize,false,鹭,lù,一类长颈、长腿、长嘴的水鸟,白鹭,bái lù,本课正文,lù,同音,,苍鹭,cāng lù,本课正文,lù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0174,5A,7,5A-L23,23,第22课,白鹭​,2,recognition,recognize,false,蓑,suō,用草等编成的雨衣；蓑毛指像蓑衣的鸟羽,蓑毛,suō máo,常用补充,suō,同音,,蓑衣,suō yī,常用补充,suō,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0175,5A,7,5A-L23,23,第22课,白鹭​,3,recognition,recognize,false,嵌,qiàn,把物体卡入另一物体的空隙中,镶嵌,xiāng qiàn,常用补充,qiàn,同音,镶,嵌入,qiàn rù,常用补充,qiàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0176,5A,7,5A-L23,23,第22课,白鹭​,4,recognition,recognize,false,匣,xiá,装东西的小盒子,镜匣,jìng xiá,本课正文,xiá,同音,,匣子,xiá zi,常用补充,xiá,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0177,5A,7,5A-L23,23,第22课,白鹭​,5,recognition,recognize,false,嗜,shì,特别爱好,嗜好,shì hào,常用补充,shì,同音,,嗜睡,shì shuì,常用补充,shì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0178,5A,7,5A-L23,23,第22课,白鹭​,6,recognition,recognize,false,澄,chéng,清澈、清明,澄清,chéng qīng,常用补充,chéng,同音,,澄澈,chéng chè,常用补充,chéng,同音,澈,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0179,5A,7,5A-L24,24,语文园地7,语文园地7,1,recognition,recognize,false,湘,xiāng,湖南省的简称,湘菜,xiāng cài,本课词语表,xiāng,同音,,湘绣,xiāng xiù,常用补充,xiāng,同音,绣,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0180,5A,7,5A-L24,24,语文园地7,语文园地7,2,recognition,recognize,false,粤,yuè,广东省的简称,粤菜,yuè cài,本课词语表,yuè,同音,,粤语,yuè yǔ,常用补充,yuè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0181,5A,7,5A-L24,24,语文园地7,语文园地7,3,recognition,recognize,false,蜀,shǔ,四川省的别称,蜀绣,shǔ xiù,本课词语表,shǔ,同音,,蜀锦,shǔ jǐn,常用补充,shǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0182,5A,7,5A-L24,24,语文园地7,语文园地7,4,recognition,recognize,false,沪,hù,上海市的简称,沪剧,hù jù,本课词语表,hù,同音,,沪语,hù yǔ,常用补充,hù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0183,5A,7,5A-L24,24,语文园地7,语文园地7,5,recognition,recognize,false,滇,diān,云南省的简称,滇剧,diān jù,本课词语表,diān,同音,,滇红,diān hóng,常用补充,diān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0184,5A,7,5A-L24,24,语文园地7,语文园地7,6,recognition,recognize,false,赣,gàn,江西省的简称,赣语,gàn yǔ,常用补充,gàn,同音,,赣剧,gàn jù,常用补充,gàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0185,5A,7,5A-L24,24,语文园地7,语文园地7,7,recognition,recognize,false,闽,mǐn,福建省的简称,闽菜,mǐn cài,常用补充,mǐn,同音,,闽剧,mǐn jù,常用补充,mǐn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0186,5A,7,5A-L24,24,语文园地7,语文园地7,8,recognition,recognize,false,陕,shǎn,陕西省的简称,,,,,,,,,,,,,0,exception,陕为陕西简称相关；陕西、陕北属地名，不凑普通词。,陕为陕西简称相关；陕西、陕北属地名，不凑普通词。,archived_revised_edition,V1.4_20261204
+5A-R-0187,5A,7,5A-L24,24,语文园地7,语文园地7,9,recognition,recognize,false,窑,yáo,烧陶瓷等的设备；也指窑洞,窑洞,yáo dòng,本课词语表,yáo,同音,,瓷窑,cí yáo,常用补充,yáo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0188,5A,7,5A-L24,24,语文园地7,语文园地7,10,recognition,recognize,false,皖,wǎn,安徽省的简称,,,,,,,,,,,,,0,exception,皖为安徽简称；皖南、皖北是地理称谓，不凑普通词。,皖为安徽简称；皖南、皖北是地理称谓，不凑普通词。,archived_revised_edition,V1.4_20261204
+5A-R-0189,5A,8,5A-L25,25,第23课,古人谈读书​,1,recognition,recognize,false,耻,chǐ,可耻、羞愧的事,羞耻,xiū chǐ,常用补充,chǐ,同音,羞,耻辱,chǐ rǔ,常用补充,chǐ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0190,5A,8,5A-L25,25,第23课,古人谈读书​,2,recognition,new_pronunciation,true,识,zhì,记住、记在心里；默而识之指默默记住所学,博闻强识,bó wén qiáng zhì,常用补充,zhì,同音,强博闻,默而识之,mò ér zhì zhī,主Agent复审补充词,,同本课目标音,,2,two_words,,课文关联的固定文言语，默默记住；识读zhì，不混认识shí。,archived_revised_edition,V1.4_20261204
+5A-R-0191,5A,8,5A-L25,25,第23课,古人谈读书​,3,recognition,recognize,false,吾,wú,文言代词，我、我们,吾辈,wú bèi,常用补充,wú,同音,,支支吾吾,zhī zhī wú wú,常用补充,wú wú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0192,5A,8,5A-L25,25,第23课,古人谈读书​,4,recognition,new_pronunciation,true,论,lún,本课论语书名用字,,,,,,,,,,,,,0,exception,论lún主要见书名论语；议论lùn不同，书名是否作为一项教学词由用户取舍。,论lún主要见书名论语；议论lùn不同，书名是否作为一项教学词由用户取舍。,archived_revised_edition,V1.4_20261204
+5A-R-0193,5A,8,5A-L25,25,第23课,古人谈读书​,5,recognition,recognize,false,矣,yǐ,文言句末语气词，表示了等语气,悔之晚矣,huǐ zhī wǎn yǐ,主Agent复审补充词,,同本课目标音,,,,,,,,1,exception,常用固定成语，指后悔已经晚了；目前仅一项，不能宣称凑齐两词。,常用固定成语，指后悔已经晚了；目前仅一项，不能宣称凑齐两词。,archived_revised_edition,V1.4_20261204
+5A-R-0194,5A,8,5A-L26,26,第24课,忆读书,1,recognition,recognize,false,宴,yàn,宴席、请客吃饭,家宴,jiā yàn,常用补充,yàn,同音,,宴会,yàn huì,常用补充,yàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0195,5A,8,5A-L26,26,第24课,忆读书,2,recognition,recognize,false,述,shù,叙说、记述,述说,shù shuō,本课词语表,shù,同音,,讲述,jiǎng shù,常用补充,shù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0196,5A,8,5A-L26,26,第24课,忆读书,3,recognition,new_pronunciation,true,传,zhuàn,记述人物生平或故事的文字作品,传记,zhuàn jì,常用补充,zhuàn,同音,记,自传,zì zhuàn,常用补充,zhuàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0197,5A,8,5A-L26,26,第24课,忆读书,4,recognition,recognize,false,煞,shà,极、很，或使人感到某种强烈情绪,煞是,shà shì,常用补充,shà,同音,,煞费苦心,shà fèi kǔ xīn,常用补充,shà,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0198,5A,8,5A-L26,26,第24课,忆读书,5,recognition,recognize,false,勉,miǎn,努力；也指鼓励,勉强,miǎn qiǎng,本课正文,miǎn,同音,,勉励,miǎn lì,常用补充,miǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0199,5A,8,5A-L26,26,第24课,忆读书,6,recognition,recognize,false,寇,kòu,盗匪、入侵者,倭寇,wō kòu,常用补充,kòu,同音,倭,敌寇,dí kòu,常用补充,kòu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0200,5A,8,5A-L26,26,第24课,忆读书,7,recognition,recognize,false,贾,jiǎ,本课贾宝玉姓名用字，贾在这里作姓,,,,,,,,,,,,,0,exception,贾jiǎ为姓；商贾、贾人读gǔ，不以贾某人名凑数。,贾jiǎ为姓；商贾、贾人读gǔ，不以贾某人名凑数。,archived_revised_edition,V1.4_20261204
+5A-R-0201,5A,8,5A-L26,26,第24课,忆读书,8,recognition,recognize,false,刊,kān,印行、发表,刊物,kān wù,本课词语表,kān,同音,,书刊,shū kān,本课词语表,kān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0202,5A,8,5A-L26,26,第24课,忆读书,9,recognition,recognize,false,琐,suǒ,细碎、繁杂,烦琐,fán suǒ,本课正文,suǒ,同音,,琐碎,suǒ suì,常用补充,suǒ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0203,5A,8,5A-L26,26,第24课,忆读书,10,recognition,recognize,false,榜,bǎng,张贴名单等的牌子；也指名次表,榜样,bǎng yàng,常用补充,bǎng,同音,,榜单,bǎng dān,常用补充,bǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0204,5A,8,5A-L26,26,第24课,忆读书,11,recognition,recognize,false,栩,xǔ,栩栩形容生动、活泼的样子,栩栩如生,xǔ xǔ rú shēng,常用补充,xǔ xǔ,同音,,,,,,,,1,exception,栩栩如生可用；栩栩独用偏少，栩栩欲活不如前者常用，不强补。,栩栩如生可用；栩栩独用偏少，栩栩欲活不如前者常用，不强补。,archived_revised_edition,V1.4_20261204
+5A-R-0205,5A,8,5A-L26,26,第24课,忆读书,12,recognition,recognize,false,呻,shēn,本指因痛苦而发声；本课无病而呻批评缺少真情实感的作品,无病而呻,wú bìng ér shēn,本课正文,shēn,同音,,呻吟,shēn yín,常用补充,shēn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0206,5A,8,5A-L26,26,第24课,忆读书,13,recognition,recognize,false,某,mǒu,指不明说或不确定的人、事物,某人,mǒu rén,常用补充,mǒu,同音,,某些,mǒu xiē,常用补充,mǒu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0207,5A,8,5A-L27,27,第25课,走遍天下书为侣,1,recognition,recognize,false,侣,lǚ,伙伴、同伴,伴侣,bàn lǚ,常用补充,lǚ,同音,,情侣,qíng lǚ,常用补充,lǚ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0208,5A,8,5A-L27,27,第25课,走遍天下书为侣,2,recognition,recognize,false,娱,yú,使人快乐、消遣,娱乐,yú lè,常用补充,yú,同音,,自娱自乐,zì yú zì lè,常用补充,yú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+5A-R-0209,5A,8,5A-L27,27,第25课,走遍天下书为侣,3,recognition,recognize,false,趟,tàng,表示往来、走一趟的次数的量词,赶趟,gǎn tàng,常用补充,tàng,同音,,,,,,,,1,exception,赶趟可保留；一趟、两趟是数量组合，趟马为戏曲术语。,赶趟可保留；一趟、两趟是数量组合，趟马为戏曲术语。,archived_revised_edition,V1.4_20261204

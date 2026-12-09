@@ -1,0 +1,251 @@
+﻿entry_id,book,unit,lesson_id,lesson_order,lesson,lesson_title,entry_order,table,requirement,blue_new_pronunciation,character,pronunciation,meaning,word_1,word_1_pinyin,word_1_origin,word_1_target_pronunciation,word_1_relation,word_1_later_characters,word_2,word_2_pinyin,word_2_origin,word_2_target_pronunciation,word_2_relation,word_2_later_characters,word_count,word_status,exception_note,usage_note,edition_status,data_version
+3B-W-0001,3B,1,3B-L01,1,第1课,古诗三首,1,writing,write,false,融,róng,泥融指泥土变湿软,融化,róng huà,常用补充,róng,同音,,融合,róng hé,常用补充,róng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0002,3B,1,3B-L01,1,第1课,古诗三首,2,writing,write,false,燕,yàn,燕子，一种常见善飞的鸟,燕子,yàn zi,本课正文,yàn,同音,,家燕,jiā yàn,常用补充,yàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0003,3B,1,3B-L01,1,第1课,古诗三首,3,writing,write,false,鸳,yuān,鸳鸯名称用字，一种常成对活动的水鸟,鸳鸯,yuān yāng,本课正文,yuān,同音,,,,,,,,1,exception,鸳鸯可用；鸳鸯戏水是固定图画主题/搭配，是否作第二词需协作。,鸳鸯可用；鸳鸯戏水是固定图画主题/搭配，是否作第二词需协作。,archived_revised_edition,V1.4_20261204
+3B-W-0004,3B,1,3B-L01,1,第1课,古诗三首,4,writing,write,false,鸯,yāng,鸳鸯名称用字,鸳鸯,yuān yāng,本课正文,yāng,同音,,,,,,,,1,exception,鸯通常联用鸳鸯；不以鸯字生造组合。,鸯通常联用鸳鸯；不以鸯字生造组合。,archived_revised_edition,V1.4_20261204
+3B-W-0005,3B,1,3B-L01,1,第1课,古诗三首,5,writing,write,false,惠,huì,惠崇的人名用字；另有给予好处之义,优惠,yōu huì,常用补充,huì,同音,,恩惠,ēn huì,常用补充,huì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0006,3B,1,3B-L01,1,第1课,古诗三首,6,writing,write,false,崇,chóng,惠崇的人名用字；另有尊重、推重之义,崇高,chóng gāo,常用补充,chóng,同音,,崇敬,chóng jìng,常用补充,chóng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0007,3B,1,3B-L01,1,第1课,古诗三首,7,writing,write,false,芽,yá,植物刚长出的嫩茎叶等部分,嫩芽,nèn yá,本课正文,yá,同音,,发芽,fā yá,常用补充,yá,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0008,3B,1,3B-L01,1,第1课,古诗三首,8,writing,write,false,梅,méi,梅树的果实，梅子,梅子,méi zi,本课正文,méi,同音,,梅花,méi huā,常用补充,méi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0009,3B,1,3B-L01,1,第1课,古诗三首,9,writing,write,false,泛,fàn,小溪泛尽指乘船沿水漂行到尽头,泛舟,fàn zhōu,常用补充,fàn,同音,,广泛,guǎng fàn,常用补充,fàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0010,3B,1,3B-L01,1,第1课,古诗三首,10,writing,write,false,减,jiǎn,减少，比原来少,减法,jiǎn fǎ,常用补充,jiǎn,同音,,减少,jiǎn shǎo,常用补充,jiǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0011,3B,1,3B-L02,2,第2课,燕子,1,writing,write,false,凑,còu,合在一起，聚拢,凑成,còu chéng,本课正文,còu,同音,,凑巧,còu qiǎo,常用补充,còu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0012,3B,1,3B-L02,2,第2课,燕子,2,writing,write,false,泼,pō,活泼中表示生动自然、充满生气,活泼,huó po,本课词语表,po,词中轻声，单字保留教材本音,,泼水,pō shuǐ,常用补充,pō,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0013,3B,1,3B-L02,2,第2课,燕子,3,writing,write,false,集,jí,赶集中指到集市买卖东西，集是集市,赶集,gǎn jí,本课词语表,jí,同音,,集合,jí hé,常用补充,jí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0014,3B,1,3B-L02,2,第2课,燕子,4,writing,write,false,偶,ǒu,偶尔指间或、有时候；也有成双之义,偶尔,ǒu ěr,本课词语表,ǒu,同音,,偶然,ǒu rán,常用补充,ǒu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0015,3B,1,3B-L02,2,第2课,燕子,5,writing,write,false,尔,ěr,偶尔的组成字；在文中与偶合用表示有时候,偶尔,ǒu ěr,本课词语表,ěr,同音,,出尔反尔,chū ěr fǎn ěr,常用补充,ěr ěr,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0016,3B,1,3B-L02,2,第2课,燕子,6,writing,write,false,沾,zhān,接触而附着上；也指略微接触,沾满,zhān mǎn,常用补充,zhān,同音,,沾水,zhān shuǐ,常用补充,zhān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0017,3B,1,3B-L02,2,第2课,燕子,7,writing,write,false,闲,xián,闲散中指悠闲、不拘束,闲散,xián sǎn,本课词语表,xián,同音,,悠闲,yōu xián,常用补充,xián,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0018,3B,1,3B-L02,2,第2课,燕子,8,writing,write,false,纤,xiān,细小,纤细,xiān xì,本课词语表,xiān,同音,,纤维,xiān wéi,常用补充,xiān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0019,3B,1,3B-L02,2,第2课,燕子,9,writing,write,false,杆,gān,竖立着的长条木头等,木杆,mù gān,课内混排页,gān,同音,,旗杆,qí gān,常用补充,gān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0020,3B,1,3B-L03,3,第3课,荷花,1,writing,write,false,荷,hé,莲这种水生植物,荷花,hé huā,本课词语表,hé,同音,,荷叶,hé yè,本课词语表,hé,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0021,3B,1,3B-L03,3,第3课,荷花,2,writing,write,false,紧,jǐn,赶紧中指抓紧时间、马上去做,赶紧,gǎn jǐn,本课词语表,jǐn,同音,,紧张,jǐn zhāng,常用补充,jǐn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0022,3B,1,3B-L03,3,第3课,荷花,3,writing,write,false,挨,āi,靠近、挨着,挨挨挤挤,āi āi jǐ jǐ,本课正文,āi āi,同音,,挨近,āi jìn,常用补充,āi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0023,3B,1,3B-L03,3,第3课,荷花,4,writing,write,false,蓬,péng,莲蓬，莲花中央结子的部分,莲蓬,lián peng,本课词语表,peng,词中轻声，单字保留教材本音,,蓬松,péng sōng,常用补充,péng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0024,3B,1,3B-L03,3,第3课,荷花,5,writing,write,false,胀,zhàng,体积膨大；饱胀指饱满得鼓起来,饱胀,bǎo zhàng,本课正文,zhàng,同音,,膨胀,péng zhàng,常用补充,zhàng,同音,膨,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0025,3B,1,3B-L03,3,第3课,荷花,6,writing,write,false,裂,liè,物体分开、破开,破裂,pò liè,本课词语表,liè,同音,,爆裂,bào liè,常用补充,liè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0026,3B,1,3B-L03,3,第3课,荷花,7,writing,write,false,势,shì,姿势中指身体或事物呈现的样子,姿势,zī shì,本课词语表,shì,同音,,形势,xíng shì,常用补充,shì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0027,3B,1,3B-L03,3,第3课,荷花,8,writing,write,false,微,wēi,轻微、细小,微风,wēi fēng,本课词语表,wēi,同音,,微笑,wēi xiào,常用补充,wēi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0028,3B,1,3B-L03,3,第3课,荷花,9,writing,write,false,记,jì,记起中指想起来,记起,jì qǐ,课内混排页,jì,同音,,日记,rì jì,常用补充,jì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0029,3B,1,3B-L05,5,语文园地1,语文园地1,1,writing,write,false,匕,bǐ,匕首名称用字，一种短小的刀,匕首,bǐ shǒu,本课词语表,bǐ,同音,,图穷匕见,tú qióng bǐ xiàn,主Agent复审补充词,,同本课目标音,,2,two_words,,常用成语，指真实意图最终暴露；三年级作为需讲典故的拓展。,archived_revised_edition,V1.4_20261204
+3B-W-0030,3B,1,3B-L05,5,语文园地1,语文园地1,2,writing,write,false,忆,yì,记得、回想,回忆,huí yì,常用补充,yì,同音,,记忆,jì yì,常用补充,yì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0031,3B,1,3B-L05,5,语文园地1,语文园地1,3,writing,write,false,艺,yì,技能、本领,艺术,yì shù,常用补充,yì,同音,,手艺,shǒu yì,常用补充,yì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0032,3B,1,3B-L05,5,语文园地1,语文园地1,4,writing,write,false,乙,yǐ,天干第二位，常用于排列次序,乙方,yǐ fāng,本课词语表,yǐ,同音,,甲乙,jiǎ yǐ,常用补充,yǐ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0033,3B,1,3B-L05,5,语文园地1,语文园地1,5,writing,write,false,冗,rǒng,多余而繁杂；冗长指过长,冗长,rǒng cháng,本课词语表,rǒng,同音,,冗余,rǒng yú,常用补充,rǒng,同音,余,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0034,3B,1,3B-L05,5,语文园地1,语文园地1,6,writing,write,false,犬,quǎn,狗,军犬,jūn quǎn,本课词语表,quǎn,同音,,警犬,jǐng quǎn,常用补充,quǎn,同音,警,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0035,3B,1,3B-L05,5,语文园地1,语文园地1,7,writing,write,false,税,shuì,按规定向国家交纳的钱或物,税收,shuì shōu,常用补充,shuì,同音,,交税,jiāo shuì,常用补充,shuì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0036,3B,1,3B-L05,5,语文园地1,语文园地1,8,writing,write,false,兑,duì,兑换中指交换、换取,兑换,duì huàn,本课词语表,duì,同音,,兑现,duì xiàn,常用补充,duì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0037,3B,1,3B-L05,5,语文园地1,语文园地1,9,writing,write,false,执,zhí,坚持自己的说法；争执是争论不相让,争执,zhēng zhí,本课词语表,zhí,同音,,执着,zhí zhuó,常用补充,zhí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0038,3B,2,3B-L06,6,第5课,守株待兔,1,writing,write,false,守,shǒu,守在固定地方不离开,守株待兔,shǒu zhū dài tù,本课正文,shǒu,同音,,看守,kān shǒu,常用补充,shǒu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0039,3B,2,3B-L06,6,第5课,守株待兔,2,writing,write,false,株,zhū,树桩，露出地面的树根部分,守株待兔,shǒu zhū dài tù,本课正文,zhū,同音,,植株,zhí zhū,常用补充,zhū,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0040,3B,2,3B-L06,6,第5课,守株待兔,3,writing,write,false,待,dài,等候,等待,děng dài,常用补充,dài,同音,,招待,zhāo dài,常用补充,dài,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0041,3B,2,3B-L06,6,第5课,守株待兔,4,writing,write,false,宋,sòng,古代宋国的国家名称用字，不是宋代,宋词,sòng cí,常用补充,sòng,同音,,宋代,sòng dài,常用补充,sòng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0042,3B,2,3B-L06,6,第5课,守株待兔,5,writing,write,false,耕,gēng,翻土、种田,耕者,gēng zhě,本课正文,gēng,同音,,耕田,gēng tián,本课正文,gēng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0043,3B,2,3B-L06,6,第5课,守株待兔,6,writing,write,false,折,zhé,弄断、弯折或折叠,折纸,zhé zhǐ,常用补充,zhé,同音,,折断,zhé duàn,常用补充,zhé,同音,断,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0044,3B,2,3B-L06,6,第5课,守株待兔,7,writing,write,false,颈,jǐng,头和身体相接的部分,长颈鹿,cháng jǐng lù,常用补充,jǐng,同音,,颈部,jǐng bù,常用补充,jǐng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0045,3B,2,3B-L06,6,第5课,守株待兔,8,writing,write,false,释,shì,放下；课文释其耒指放下农具,解释,jiě shì,常用补充,shì,同音,,释放,shì fàng,常用补充,shì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0046,3B,2,3B-L06,6,第5课,守株待兔,9,writing,write,false,其,qí,代词，他的；其耒指那个人的耒,其中,qí zhōng,常用补充,qí,同音,,其他,qí tā,常用补充,qí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0047,3B,2,3B-L06,6,第5课,守株待兔,10,writing,write,false,复,fù,再、重复；也指恢复,重复,chóng fù,常用补充,fù,同音,,复习,fù xí,常用补充,fù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0048,3B,2,3B-L07,7,第6课,会摇尾巴的狼,1,writing,write,false,装,zhuāng,假装、装出某种样子,装出,zhuāng chū,本课正文,zhuāng,同音,,假装,jiǎ zhuāng,常用补充,zhuāng,同音,假,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0049,3B,2,3B-L07,7,第6课,会摇尾巴的狼,2,writing,write,false,驯,xùn,温顺、不凶暴,驯良,xùn liáng,本课词语表,xùn,同音,,驯服,xùn fú,常用补充,xùn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0050,3B,2,3B-L07,7,第6课,会摇尾巴的狼,3,writing,write,false,良,liáng,好、善良,驯良,xùn liáng,本课词语表,liáng,同音,,善良,shàn liáng,本课词语表,liáng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0051,3B,2,3B-L07,7,第6课,会摇尾巴的狼,4,writing,write,false,善,shàn,心地好、不伤害别人,善良,shàn liáng,本课词语表,shàn,同音,,友善,yǒu shàn,常用补充,shàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0052,3B,2,3B-L07,7,第6课,会摇尾巴的狼,5,writing,write,false,伸,shēn,向外展开、伸出,伸出,shēn chū,常用补充,shēn,同音,,伸手,shēn shǒu,常用补充,shēn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0053,3B,2,3B-L07,7,第6课,会摇尾巴的狼,6,writing,write,false,谢,xiè,道谢、感谢；也指花凋落,答谢,dá xiè,本课词语表,xiè,同音,,感谢,gǎn xiè,常用补充,xiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0054,3B,2,3B-L07,7,第6课,会摇尾巴的狼,7,writing,write,false,尘,chén,尘土，细小的土粒,尘土,chén tǔ,本课词语表,chén,同音,,灰尘,huī chén,常用补充,chén,同音,灰,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0055,3B,2,3B-L07,7,第6课,会摇尾巴的狼,8,writing,write,false,凶,xiōng,凶恶、凶猛,凶恶,xiōng è,本课词语表,xiōng,同音,,凶猛,xiōng měng,常用补充,xiōng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0056,3B,2,3B-L07,7,第6课,会摇尾巴的狼,9,writing,write,false,恶,è,凶狠、坏,凶恶,xiōng è,本课词语表,è,同音,,恶狠狠,è hěn hěn,本课词语表,è,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0057,3B,2,3B-L07,7,第6课,会摇尾巴的狼,10,writing,write,false,狠,hěn,凶恶、残酷,恶狠狠,è hěn hěn,本课词语表,hěn hěn,同音,,狠心,hěn xīn,常用补充,hěn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0058,3B,2,3B-L07,7,第6课,会摇尾巴的狼,11,writing,write,false,猎,liè,捕捉野兽,猎人,liè rén,本课词语表,liè,同音,,打猎,dǎ liè,常用补充,liè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0059,3B,2,3B-L07,7,第6课,会摇尾巴的狼,12,writing,write,false,拾,shí,收拾中指惩处、教训；另有整理拾取义,收拾,shōu shi,本课词语表,shi,词中轻声，单字保留教材本音,,拾取,shí qǔ,常用补充,shí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0060,3B,2,3B-L08,8,第7课,鹿角和鹿腿,1,writing,write,false,渴,kě,口里缺水、想喝水,口渴,kǒu kě,本课正文,kě,同音,,渴望,kě wàng,常用补充,kě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0061,3B,2,3B-L08,8,第7课,鹿角和鹿腿,2,writing,write,false,喝,hē,喝水，把水饮入口中,喝水,hē shuǐ,常用补充,hē,同音,,喝茶,hē chá,常用补充,hē,同音,茶,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0062,3B,2,3B-L08,8,第7课,鹿角和鹿腿,3,writing,write,false,匀,yún,均衡、合适,匀称,yún chèn,本课词语表,yún,同音,,均匀,jūn yun,常用补充,yun,词中轻声，单字保留教材本音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0063,3B,2,3B-L08,8,第7课,鹿角和鹿腿,4,writing,write,false,称,chèn,适合、相配,匀称,yún chèn,本课词语表,chèn,同音,,称心,chèn xīn,常用补充,chèn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0064,3B,2,3B-L08,8,第7课,鹿角和鹿腿,5,writing,write,false,致,zhì,别致中指新奇而不同一般的风格,别致,bié zhì,本课词语表,zhì,同音,,精致,jīng zhì,常用补充,zhì,同音,精,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0065,3B,2,3B-L08,8,第7课,鹿角和鹿腿,6,writing,write,false,束,shù,捆在一起的东西；也指限制,花束,huā shù,常用补充,shù,同音,,光束,guāng shù,常用补充,shù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0066,3B,2,3B-L08,8,第7课,鹿角和鹿腿,7,writing,write,false,配,pèi,相称、相适合,搭配,dā pèi,常用补充,pèi,同音,,配合,pèi hé,常用补充,pèi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0067,3B,2,3B-L08,8,第7课,鹿角和鹿腿,8,writing,write,false,甩,shuǎi,用力向一边摆动或扔出去,甩动,shuǎi dòng,常用补充,shuǎi,同音,,甩开,shuǎi kāi,常用补充,shuǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0068,3B,2,3B-L08,8,第7课,鹿角和鹿腿,9,writing,write,false,丧,sàng,灰心丧气中指失去精神、气势,灰心丧气,huī xīn sàng qì,本课词语表,sàng,同音,,沮丧,jǔ sàng,常用补充,sàng,同音,沮,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0069,3B,2,3B-L08,8,第7课,鹿角和鹿腿,10,writing,write,false,追,zhuī,在后面跟着赶,追赶,zhuī gǎn,常用补充,zhuī,同音,赶,追求,zhuī qiú,常用补充,zhuī,同音,求,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0070,3B,2,3B-L08,8,第7课,鹿角和鹿腿,11,writing,write,false,扯,chě,拉、撕,拉扯,lā chě,常用补充,chě,同音,,扯开,chě kāi,常用补充,chě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0071,3B,2,3B-L08,8,第7课,鹿角和鹿腿,12,writing,write,false,叹,tàn,因感慨等发出长的呼气声,叹气,tàn qì,本课词语表,tàn,同音,,感叹,gǎn tàn,常用补充,tàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0072,3B,2,3B-L08,8,第7课,鹿角和鹿腿,13,writing,write,false,逃,táo,离开危险或躲开追赶,逃生,táo shēng,本课词语表,táo,同音,,逃跑,táo pǎo,常用补充,táo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0073,3B,3,3B-L10,10,第9课,海底世界,1,writing,write,false,官,guān,器官中指生物体内有某种功能的部分,器官,qì guān,本课词语表,guān,同音,,五官,wǔ guān,常用补充,guān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0074,3B,3,3B-L10,10,第9课,海底世界,2,writing,write,false,否,fǒu,表示不、不是；是否表示是不是,是否,shì fǒu,本课词语表,fǒu,同音,,否定,fǒu dìng,常用补充,fǒu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0075,3B,3,3B-L10,10,第9课,海底世界,3,writing,write,false,窃,qiè,窃窃私语中指声音小、私下进行,窃窃私语,qiè qiè sī yǔ,本课词语表,qiè qiè,同音,,偷窃,tōu qiè,常用补充,qiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0076,3B,3,3B-L10,10,第9课,海底世界,4,writing,write,false,私,sī,私下、秘密地,窃窃私语,qiè qiè sī yǔ,本课词语表,sī,同音,,私事,sī shì,常用补充,sī,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0077,3B,3,3B-L10,10,第9课,海底世界,5,writing,write,false,汪,wāng,形容狗叫；也形容液体聚成片,汪汪,wāng wāng,本课正文,wāng wāng,同音,,水汪汪,shuǐ wāng wāng,常用补充,wāng wāng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0078,3B,3,3B-L10,10,第9课,海底世界,6,writing,write,false,危,wēi,不安全、可能受损害,危险,wēi xiǎn,本课词语表,wēi,同音,,危急,wēi jí,常用补充,wēi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0079,3B,3,3B-L10,10,第9课,海底世界,7,writing,write,false,险,xiǎn,危险；也指难以通过,危险,wēi xiǎn,本课词语表,xiǎn,同音,,险情,xiǎn qíng,常用补充,xiǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0080,3B,3,3B-L10,10,第9课,海底世界,8,writing,write,false,肌,jī,肌肉，身体中能收缩使人和动物运动的组织,肌肉,jī ròu,本课词语表,jī,同音,,肌肤,jī fū,常用补充,jī,同音,肤,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0081,3B,3,3B-L10,10,第9课,海底世界,9,writing,write,false,攻,gōng,攻击中指进攻、打击,攻击,gōng jī,本课词语表,gōng,同音,,进攻,jìn gōng,常用补充,gōng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0082,3B,3,3B-L10,10,第9课,海底世界,10,writing,write,false,免,miǎn,免费中表示不用付钱,免费,miǎn fèi,本课词语表,miǎn,同音,,避免,bì miǎn,常用补充,miǎn,同音,避,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0083,3B,3,3B-L10,10,第9课,海底世界,11,writing,write,false,费,fèi,免费中指所需的钱,免费,miǎn fèi,本课词语表,fèi,同音,,费用,fèi yòng,常用补充,fèi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0084,3B,3,3B-L10,10,第9课,海底世界,12,writing,write,false,异,yì,不同；差异是不同的地方，奇异是奇特,差异,chā yì,本课词语表,yì,同音,,奇异,qí yì,本课词语表,yì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0085,3B,3,3B-L10,10,第9课,海底世界,13,writing,write,false,达,dá,达到某个数量或程度,长达,cháng dá,课内混排页,dá,同音,,到达,dào dá,常用补充,dá,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0086,3B,3,3B-L11,11,第10课,石蜂,1,writing,write,false,验,yàn,检查、证实或经历,实验,shí yàn,本课词语表,yàn,同音,,验证,yàn zhèng,本课词语表,yàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0087,3B,3,3B-L11,11,第10课,石蜂,2,writing,write,false,证,zhèng,证明、查验事实,验证,yàn zhèng,本课词语表,zhèng,同音,,证明,zhèng míng,常用补充,zhèng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0088,3B,3,3B-L11,11,第10课,石蜂,3,writing,write,false,阻,zǔ,阻挡，妨碍前进,阻力,zǔ lì,本课词语表,zǔ,同音,,阻止,zǔ zhǐ,常用补充,zǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0089,3B,3,3B-L11,11,第10课,石蜂,4,writing,write,false,约,yuē,大约中表示估计、不是精确数量,大约,dà yuē,本课词语表,yuē,同音,,约定,yuē dìng,常用补充,yuē,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0090,3B,3,3B-L11,11,第10课,石蜂,5,writing,write,false,括,kuò,包括指包含在内,包括,bāo kuò,本课词语表,kuò,同音,,概括,gài kuò,常用补充,kuò,同音,概,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0091,3B,3,3B-L11,11,第10课,石蜂,6,writing,write,false,检,jiǎn,查看，查验,检查,jiǎn chá,本课词语表,jiǎn,同音,,检验,jiǎn yàn,常用补充,jiǎn,同音,验,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0092,3B,3,3B-L11,11,第10课,石蜂,7,writing,write,false,查,chá,查看、核对,检查,jiǎn chá,本课词语表,chá,同音,,查看,chá kàn,常用补充,chá,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0093,3B,3,3B-L11,11,第10课,石蜂,8,writing,write,false,迷,mí,迷失中指弄不清方向,迷失,mí shī,本课词语表,mí,同音,,迷路,mí lù,常用补充,mí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0094,3B,3,3B-L11,11,第10课,石蜂,9,writing,write,false,误,wù,不正确、差错,无误,wú wù,本课词语表,wù,同音,,错误,cuò wù,常用补充,wù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0095,3B,3,3B-L11,11,第10课,石蜂,10,writing,write,false,逆,nì,方向相反,逆风,nì fēng,本课词语表,nì,同音,,逆行,nì xíng,常用补充,nì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0096,3B,3,3B-L11,11,第10课,石蜂,11,writing,write,false,陌,mò,不熟悉,陌生,mò shēng,本课词语表,mò,同音,,陌路,mò lù,常用补充,mò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0097,3B,4,3B-L13,13,第12课,古诗三首,1,writing,write,false,旧,jiù,原来的、过去的,旧符,jiù fú,本课正文,jiù,同音,,新旧,xīn jiù,常用补充,jiù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0098,3B,4,3B-L13,13,第12课,古诗三首,2,writing,write,false,符,fú,桃符，古时挂门边的门饰,桃符,táo fú,本课正文,fú,同音,,符号,fú hào,常用补充,fú,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0099,3B,4,3B-L13,13,第12课,古诗三首,3,writing,write,false,牧,mù,放养牲畜；牧童是放牧的孩子,牧童,mù tóng,本课正文,mù,同音,,放牧,fàng mù,常用补充,mù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0100,3B,4,3B-L13,13,第12课,古诗三首,4,writing,write,false,纷,fēn,纷纷指接连不断或许多一起出现,纷纷,fēn fēn,本课正文,fēn fēn,同音,,纷飞,fēn fēi,常用补充,fēn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0101,3B,4,3B-L13,13,第12课,古诗三首,5,writing,write,false,魂,hún,精神；断魂形容非常悲伤,断魂,duàn hún,本课正文,hún,同音,,灵魂,líng hún,常用补充,hún,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0102,3B,4,3B-L13,13,第12课,古诗三首,6,writing,write,false,借,jiè,借问中表示请问、询问,借问,jiè wèn,本课正文,jiè,同音,,借书,jiè shū,常用补充,jiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0103,3B,4,3B-L13,13,第12课,古诗三首,7,writing,write,false,酒,jiǔ,含酒精的饮品；酒家是酒馆,酒家,jiǔ jiā,本课正文,jiǔ,同音,,酒杯,jiǔ bēi,常用补充,jiǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0104,3B,4,3B-L13,13,第12课,古诗三首,8,writing,write,false,遥,yáo,距离远,遥远,yáo yuǎn,常用补充,yáo,同音,,遥望,yáo wàng,常用补充,yáo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0105,3B,4,3B-L13,13,第12课,古诗三首,9,writing,write,false,兄,xiōng,哥哥；兄弟指哥哥和弟弟,兄弟,xiōng dì,本课正文,xiōng,同音,,兄长,xiōng zhǎng,常用补充,xiōng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0106,3B,4,3B-L13,13,第12课,古诗三首,10,writing,write,false,逢,féng,遇到,每逢,měi féng,本课正文,féng,同音,,相逢,xiāng féng,常用补充,féng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0107,3B,4,3B-L13,13,第12课,古诗三首,11,writing,write,false,佳,jiā,美好,佳节,jiā jié,本课正文,jiā,同音,,佳作,jiā zuò,常用补充,jiā,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0108,3B,4,3B-L13,13,第12课,古诗三首,12,writing,write,false,倍,bèi,加倍、更加；倍思亲指更加思念亲人,加倍,jiā bèi,常用补充,bèi,同音,,倍数,bèi shù,常用补充,bèi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0109,3B,4,3B-L14,14,第13课,纸的发明,1,writing,write,false,伟,wěi,高大、出色,伟大,wěi dà,本课词语表,wěi,同音,,雄伟,xióng wěi,常用补充,wěi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0110,3B,4,3B-L14,14,第13课,纸的发明,2,writing,write,false,贡,gòng,贡献中指把自己的力量、成果等献给集体,贡献,gòng xiàn,本课词语表,gòng,同音,,贡品,gòng pǐn,常用补充,gòng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0111,3B,4,3B-L14,14,第13课,纸的发明,3,writing,write,false,献,xiàn,贡献中指把力量或成果给予大家,贡献,gòng xiàn,本课词语表,xiàn,同音,,奉献,fèng xiàn,常用补充,xiàn,同音,奉,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0112,3B,4,3B-L14,14,第13课,纸的发明,4,writing,write,false,创,chuàng,创造、开始做,创造,chuàng zào,本课词语表,chuàng,同音,,创新,chuàng xīn,常用补充,chuàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0113,3B,4,3B-L14,14,第13课,纸的发明,5,writing,write,false,尤,yóu,尤其中表示特别、更加,尤其,yóu qí,本课词语表,yóu,同音,,尤为,yóu wèi,常用补充,yóu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0114,3B,4,3B-L14,14,第13课,纸的发明,6,writing,write,false,存,cún,保留下来、储存,保存,bǎo cún,本课词语表,cún,同音,,存在,cún zài,常用补充,cún,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0115,3B,4,3B-L14,14,第13课,纸的发明,7,writing,write,false,累,lěi,逐步聚集、积存,积累,jī lěi,本课词语表,lěi,同音,,累计,lěi jì,常用补充,lěi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0116,3B,4,3B-L14,14,第13课,纸的发明,8,writing,write,false,改,gǎi,改进中指改变原有做法，使更好,改进,gǎi jìn,本课词语表,gǎi,同音,,改变,gǎi biàn,常用补充,gǎi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0117,3B,4,3B-L14,14,第13课,纸的发明,9,writing,write,false,价,jià,价钱，购买物品所需的钱,价格,jià gé,本课词语表,jià,同音,,价钱,jià qian,常用补充,jià,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0118,3B,4,3B-L14,14,第13课,纸的发明,10,writing,write,false,促,cù,促使、推动事物发展,促进,cù jìn,本课词语表,cù,同音,,促使,cù shǐ,常用补充,cù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0119,3B,4,3B-L14,14,第13课,纸的发明,11,writing,write,false,社,shè,社会是人们共同生活形成的整体,社会,shè huì,本课词语表,shè,同音,,社区,shè qū,常用补充,shè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0120,3B,4,3B-L15,15,第14课,赵州桥,1,writing,write,false,赵,zhào,赵州桥地名用字；也为姓氏，不用专名凑两词,,,,,,,,,,,,,0,exception,赵为姓，赵氏/赵姓是说明，赵州等为地名，不计两个词。,赵为姓，赵氏/赵姓是说明，赵州等为地名，不计两个词。,archived_revised_edition,V1.4_20261204
+3B-W-0121,3B,4,3B-L15,15,第14课,赵州桥,2,writing,write,false,桥,qiáo,小桥，架在水面等处供通行的建筑,小桥,xiǎo qiáo,本课正文,qiáo,同音,,天桥,tiān qiáo,常用补充,qiáo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0122,3B,4,3B-L15,15,第14课,赵州桥,3,writing,write,false,拱,gǒng,弧形结构；石拱桥是有拱形桥洞的桥,拱桥,gǒng qiáo,本课正文,gǒng,同音,,拱门,gǒng mén,常用补充,gǒng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0123,3B,4,3B-L15,15,第14课,赵州桥,4,writing,write,false,济,jì,安济桥桥名用字；另有帮助、渡过之义,救济,jiù jì,常用补充,jì,同音,,经济,jīng jì,常用补充,jì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0124,3B,4,3B-L15,15,第14课,赵州桥,5,writing,write,false,设,shè,设想中表示想出或安排,设计,shè jì,本课词语表,shè,同音,,设想,shè xiǎng,常用补充,shè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0125,3B,4,3B-L15,15,第14课,赵州桥,6,writing,write,false,计,jì,设计中指计划、构思,设计,shè jì,本课词语表,jì,同音,,计划,jì huà,常用补充,jì,同音,划,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0126,3B,4,3B-L15,15,第14课,赵州桥,7,writing,write,false,史,shǐ,过去发生的事情或对它的记载,历史,lì shǐ,本课词语表,shǐ,同音,,史书,shǐ shū,常用补充,shǐ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0127,3B,4,3B-L15,15,第14课,赵州桥,8,writing,write,false,坚,jiān,硬、牢固或不改变,坚固,jiān gù,本课词语表,jiān,同音,,坚硬,jiān yìng,常用补充,jiān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0128,3B,4,3B-L15,15,第14课,赵州桥,9,writing,write,false,固,gù,结实，不容易改变,坚固,jiān gù,本课词语表,gù,同音,,固定,gù dìng,常用补充,gù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0129,3B,4,3B-L15,15,第14课,赵州桥,10,writing,write,false,且,qiě,而且的组成字；也表示暂且,而且,ér qiě,本课词语表,qiě,同音,,并且,bìng qiě,常用补充,qiě,同音,并,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0130,3B,4,3B-L15,15,第14课,赵州桥,11,writing,write,false,栏,lán,用来遮拦、防护的条状构造,石栏,shí lán,课内混排页,lán,同音,,栏杆,lán gān,常用补充,lán,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0131,3B,4,3B-L15,15,第14课,赵州桥,12,writing,write,false,贵,guì,珍贵，价值高而难得,宝贵,bǎo guì,本课词语表,guì,同音,,珍贵,zhēn guì,常用补充,guì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0132,3B,4,3B-L15,15,第14课,赵州桥,13,writing,write,false,历,lì,经历、过去；历史指过去发生的事,历史,lì shǐ,本课词语表,lì,同音,,经历,jīng lì,常用补充,lì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0133,3B,4,3B-L17,17,语文园地4,语文园地4,1,writing,write,false,援,yuán,帮助、救助,援助,yuán zhù,本课词语表,yuán,同音,,支援,zhī yuán,常用补充,yuán,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0134,3B,4,3B-L17,17,语文园地4,语文园地4,2,writing,write,false,掷,zhì,扔、投,投掷,tóu zhì,本课词语表,zhì,同音,,掷地有声,zhì dì yǒu shēng,常用补充,zhì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0135,3B,4,3B-L17,17,语文园地4,语文园地4,3,writing,write,false,投,tóu,扔、使物体离手向目标运动,投掷,tóu zhì,本课词语表,tóu,同音,,投球,tóu qiú,常用补充,tóu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0136,3B,4,3B-L17,17,语文园地4,语文园地4,4,writing,write,false,捞,lāo,从水中取物,打捞,dǎ lāo,本课词语表,lāo,同音,,捞鱼,lāo yú,常用补充,lāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0137,3B,4,3B-L17,17,语文园地4,语文园地4,5,writing,write,false,拆,chāi,把合在一起的东西分开,拆分,chāi fēn,本课词语表,chāi,同音,,拆开,chāi kāi,常用补充,chāi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0138,3B,4,3B-L17,17,语文园地4,语文园地4,6,writing,write,false,搅,jiǎo,用手或工具使东西混合、转动,搅动,jiǎo dòng,本课词语表,jiǎo,同音,,搅拌,jiǎo bàn,常用补充,jiǎo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0139,3B,4,3B-L17,17,语文园地4,语文园地4,7,writing,write,false,拓,tuò,开拓、扩大,拓展,tuò zhǎn,本课词语表,tuò,同音,,开拓,kāi tuò,常用补充,tuò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0140,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,1,writing,write,false,萝,luó,萝卜名称用字，一种蔬菜,胡萝卜,hú luó bo,本课词语表,luó,同音,,萝卜,luó bo,本课正文,luó,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0141,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,2,writing,write,false,卜,bo,萝卜名称用字，本词读轻声,胡萝卜,hú luó bo,本课词语表,bo,同音,,萝卜,luó bo,本课正文,bo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0142,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,3,writing,write,false,愁,chóu,心情苦闷、担忧,发愁,fā chóu,本课词语表,chóu,同音,,愁眉苦脸,chóu méi kǔ liǎn,常用补充,chóu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0143,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,4,writing,write,false,浓,nóng,浓密中指稠密、数量多,浓密,nóng mì,本课词语表,nóng,同音,,浓厚,nóng hòu,常用补充,nóng,同音,厚,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0144,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,5,writing,write,false,够,gòu,达到需要的数量、程度,足够,zú gòu,本课词语表,gòu,同音,,能够,néng gòu,常用补充,gòu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0145,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,6,writing,write,false,确,què,确实、真实可靠,确定,què dìng,本课词语表,què,同音,,确实,què shí,本课词语表,què,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0146,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,7,writing,write,false,段,duàn,较长事物分成的部分,段落,duàn luò,常用补充,duàn,同音,,片段,piàn duàn,常用补充,duàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0147,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,8,writing,write,false,系,jì,打结、拴住,系紧,jì jǐn,常用补充,jì,同音,紧,系上,jì shàng,常用补充,jì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0148,3B,5,3B-L18,18,第16课,胡萝卜先生的长胡子,9,writing,write,false,姐,jiě,姐姐，同辈中比自己年长的女性家人,姐姐,jiě jie,常用补充,jiě jie,词中轻声，单字保留教材本音,,姐妹,jiě mèi,常用补充,jiě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0149,3B,5,3B-L19,19,第17课,我变成了一棵树,1,writing,write,false,希,xī,希望指期望达到某种目的,希望,xī wàng,本课词语表,xī,同音,,希冀,xī jì,主Agent复审补充词,,同本课目标音,,2,two_words,,意为希望、期待，常见书面词，三年级需释义。,archived_revised_edition,V1.4_20261204
+3B-W-0150,3B,5,3B-L19,19,第17课,我变成了一棵树,2,writing,write,false,担,dān,承担、负担；担心指放心不下,担心,dān xīn,本课词语表,dān,同音,,承担,chéng dān,常用补充,dān,同音,承,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0151,3B,5,3B-L19,19,第17课,我变成了一棵树,3,writing,write,false,容,róng,容易中表示做起来不费力,容易,róng yì,本课词语表,róng,同音,,容许,róng xǔ,常用补充,róng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0152,3B,5,3B-L19,19,第17课,我变成了一棵树,4,writing,write,false,易,yì,容易，不难,容易,róng yì,本课词语表,yì,同音,,简易,jiǎn yì,常用补充,yì,同音,简,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0153,3B,5,3B-L19,19,第17课,我变成了一棵树,5,writing,write,false,震,zhèn,振动、使摇动,震动,zhèn dòng,常用补充,zhèn,同音,,地震,dì zhèn,常用补充,zhèn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0154,3B,5,3B-L19,19,第17课,我变成了一棵树,6,writing,write,false,零,líng,丁零拟声词的组成字；也表示没有数量,丁零,dīng líng,本课词语表,líng,同音,,零食,líng shí,常用补充,líng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0155,3B,5,3B-L19,19,第17课,我变成了一棵树,7,writing,write,false,肠,cháng,香肠中指用肠衣裹馅制成的食品,香肠,xiāng cháng,本课词语表,cháng,同音,,肠胃,cháng wèi,常用补充,cháng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0156,3B,5,3B-L19,19,第17课,我变成了一棵树,8,writing,write,false,麻,má,麻烦中指烦琐、使人费事,麻烦,má fan,本课词语表,má,同音,,麻布,má bù,常用补充,má,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0157,3B,5,3B-L19,19,第17课,我变成了一棵树,9,writing,write,false,烦,fán,麻烦中指烦琐、费事,麻烦,má fan,本课词语表,fan,词中轻声，单字保留教材本音,,烦恼,fán nǎo,常用补充,fán,同音,恼,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0158,3B,6,3B-L20,20,第18课,童年的水墨画,1,writing,write,false,垂,chuí,向下低落、垂下,垂柳,chuí liǔ,本课词语表,chuí,同音,,下垂,xià chuí,常用补充,chuí,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0159,3B,6,3B-L20,20,第18课,童年的水墨画,2,writing,write,false,染,rǎn,着上颜色,染绿,rǎn lǜ,本课正文,rǎn,同音,,染色,rǎn sè,常用补充,rǎn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0160,3B,6,3B-L20,20,第18课,童年的水墨画,3,writing,write,false,碎,suì,完整的东西破成小片；诗中比喻水中影子散开,破碎,pò suì,常用补充,suì,同音,,粉碎,fěn suì,常用补充,suì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0161,3B,6,3B-L20,20,第18课,童年的水墨画,4,writing,write,false,翅,chì,鸟虫等用来飞行的器官,翅膀,chì bǎng,本课词语表,chì,同音,,鸡翅,jī chì,常用补充,chì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0162,3B,6,3B-L20,20,第18课,童年的水墨画,5,writing,write,false,膀,bǎng,翅膀的组成部分；也指肩膀,翅膀,chì bǎng,本课词语表,bǎng,同音,,肩膀,jiān bǎng,常用补充,bǎng,同音,肩,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0163,3B,6,3B-L20,20,第18课,童年的水墨画,6,writing,write,false,拨,bō,用手使水向某方向运动,拨动,bō dòng,本课正文,bō,同音,,拨水,bō shuǐ,常用补充,bō,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0164,3B,6,3B-L20,20,第18课,童年的水墨画,7,writing,write,false,浪,làng,水面上起伏的水波,浪花,làng huā,本课正文,làng,同音,,海浪,hǎi làng,常用补充,làng,同音,海,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0165,3B,6,3B-L20,20,第18课,童年的水墨画,8,writing,write,false,抖,dǒu,颤动或振动,抖动,dǒu dòng,常用补充,dǒu,同音,,发抖,fā dǒu,常用补充,dǒu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0166,3B,6,3B-L21,21,第19课,肥皂泡,1,writing,write,false,皂,zào,肥皂，一种清洁用品,肥皂泡,féi zào pào,本课词语表,zào,同音,,肥皂,féi zào,本课正文,zào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0167,3B,6,3B-L21,21,第19课,肥皂泡,2,writing,write,false,泡,pào,液体中充满气体的球状物,肥皂泡,féi zào pào,本课词语表,pào,同音,,泡沫,pào mò,常用补充,pào,同音,沫,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0168,3B,6,3B-L21,21,第19课,肥皂泡,3,writing,write,false,类,lèi,按性质特点分成的类别,种类,zhǒng lèi,本课词语表,lèi,同音,,分类,fēn lèi,常用补充,lèi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0169,3B,6,3B-L21,21,第19课,肥皂泡,4,writing,write,false,弄,nòng,和弄中指搅动,弄错,nòng cuò,常用补充,nòng,同音,,玩弄,wán nòng,常用补充,nòng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0170,3B,6,3B-L21,21,第19课,肥皂泡,5,writing,write,false,溶,róng,物质进入液体后均匀分散其中,溶化,róng huà,本课词语表,róng,同音,,溶解,róng jiě,常用补充,róng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0171,3B,6,3B-L21,21,第19课,肥皂泡,6,writing,write,false,套,tào,套在物体外面的筒状物,套管,tào guǎn,本课正文,tào,同音,,手套,shǒu tào,常用补充,tào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0172,3B,6,3B-L21,21,第19课,肥皂泡,7,writing,write,false,悠,yōu,软悠悠、轻悠悠中形容轻柔缓慢,悠闲,yōu xián,常用补充,yōu,同音,,悠久,yōu jiǔ,常用补充,yōu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0173,3B,6,3B-L21,21,第19课,肥皂泡,8,writing,write,false,若,ruò,如果、假如,若是,ruò shì,本课正文,ruò,同音,,假若,jiǎ ruò,常用补充,ruò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0174,3B,6,3B-L21,21,第19课,肥皂泡,9,writing,write,false,骄,jiāo,骄傲中指因做成某事而自豪,骄傲,jiāo ào,本课词语表,jiāo,同音,,骄阳,jiāo yáng,常用补充,jiāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0175,3B,6,3B-L21,21,第19课,肥皂泡,10,writing,write,false,傲,ào,自豪；也有自以为了不起的意思,骄傲,jiāo ào,本课词语表,ào,同音,,傲慢,ào màn,常用补充,ào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0176,3B,6,3B-L22,22,第20课,灰雀,1,writing,write,false,雀,què,灰雀这种鸟的名称用字,灰雀,huī què,本课正文,què,同音,,麻雀,má què,常用补充,què,同音,麻,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0177,3B,6,3B-L22,22,第20课,灰雀,2,writing,write,false,养,yǎng,养病中指休息调养以恢复健康,养病,yǎng bìng,本课词语表,yǎng,同音,,培养,péi yǎng,常用补充,yǎng,同音,培,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0178,3B,6,3B-L22,22,第20课,灰雀,3,writing,write,false,粉,fěn,粉红中表示白里透红的颜色,粉红,fěn hóng,本课词语表,fěn,同音,,面粉,miàn fěn,常用补充,fěn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0179,3B,6,3B-L22,22,第20课,灰雀,4,writing,write,false,惹,rě,引起、招来,惹人,rě rén,本课正文,rě,同音,,惹人喜爱,rě rén xǐ ài,本课正文,rě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0180,3B,6,3B-L22,22,第20课,灰雀,5,writing,write,false,仰,yǎng,脸向上，与俯相对,仰望,yǎng wàng,本课词语表,yǎng,同音,,仰头,yǎng tóu,常用补充,yǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0181,3B,6,3B-L22,22,第20课,灰雀,6,writing,write,false,粒,lì,谷粒指谷物一颗一颗的子实,谷粒,gǔ lì,本课正文,lì,同音,,颗粒,kē lì,常用补充,lì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0182,3B,6,3B-L22,22,第20课,灰雀,7,writing,write,false,遍,biàn,找遍中表示全部、每个地方都找了,遍地,biàn dì,常用补充,biàn,同音,,遍布,biàn bù,常用补充,biàn,同音,布,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0183,3B,6,3B-L22,22,第20课,灰雀,8,writing,write,false,者,zhě,或者中表示选择关系,或者,huò zhě,本课词语表,zhě,同音,,作者,zuò zhě,常用补充,zhě,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0184,3B,6,3B-L22,22,第20课,灰雀,9,writing,write,false,惜,xī,可惜中表示惋惜,可惜,kě xī,本课词语表,xī,同音,,珍惜,zhēn xī,常用补充,xī,同音,珍,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0185,3B,6,3B-L24,24,语文园地6,语文园地6,1,writing,write,false,旭,xù,初升的太阳,旭日,xù rì,本课词语表,xù,同音,,旭日东升,xù rì dōng shēng,常用补充,xù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0186,3B,6,3B-L24,24,语文园地6,语文园地6,2,writing,write,false,屿,yǔ,小岛,岛屿,dǎo yǔ,本课词语表,yǔ,同音,,,,,,,,1,exception,岛屿自然；小屿为临时修饰，群屿偏书面，不能仅因语法成立就凑数。,岛屿自然；小屿为临时修饰，群屿偏书面，不能仅因语法成立就凑数。,archived_revised_edition,V1.4_20261204
+3B-W-0187,3B,6,3B-L24,24,语文园地6,语文园地6,3,writing,write,false,舰,jiàn,大型军用船,军舰,jūn jiàn,本课词语表,jiàn,同音,,舰队,jiàn duì,常用补充,jiàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0188,3B,6,3B-L24,24,语文园地6,语文园地6,4,writing,write,false,锚,máo,船停泊时沉入水中固定船的器具,铁锚,tiě máo,本课词语表,máo,同音,,船锚,chuán máo,常用补充,máo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0189,3B,6,3B-L24,24,语文园地6,语文园地6,5,writing,write,false,瞭,liào,远望、从高处向远处看,瞭望,liào wàng,本课词语表,liào,同音,,瞭望台,liào wàng tái,常用补充,liào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0190,3B,6,3B-L24,24,语文园地6,语文园地6,6,writing,write,false,巡,xún,来回察看、巡视,巡航,xún háng,本课词语表,xún,同音,,巡逻,xún luó,常用补充,xún,同音,逻,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0191,3B,7,3B-L25,25,第22课,火烧云,1,writing,write,false,烧,shāo,燃烧；课文借烧形容云被霞光染红,火烧云,huǒ shāo yún,本课词语表,shāo,同音,,烧火,shāo huǒ,常用补充,shāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0192,3B,7,3B-L25,25,第22课,火烧云,2,writing,write,false,盈,yíng,充满；笑盈盈形容满面笑容,笑盈盈,xiào yíng yíng,本课词语表,yíng yíng,同音,,盈利,yíng lì,常用补充,yíng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0193,3B,7,3B-L25,25,第22课,火烧云,3,writing,write,false,乘,chéng,乘凉中指利用凉爽条件休息,乘凉,chéng liáng,本课词语表,chéng,同音,,乘车,chéng chē,常用补充,chéng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0194,3B,7,3B-L25,25,第22课,火烧云,4,writing,write,false,寿,shòu,活的年岁长；也指寿命,高寿,gāo shòu,本课词语表,shòu,同音,,长寿,cháng shòu,常用补充,shòu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0195,3B,7,3B-L25,25,第22课,火烧云,5,writing,write,false,彤,tóng,红色；红彤彤形容很红,红彤彤,hóng tōng tōng,本课词语表,tōng tōng,ABB式形容词中叠音读第一声；字表本音tóng保留，词内标tōng，不用这一规则放行其他异读。,,彤云,tóng yún,常用补充,tóng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0196,3B,7,3B-L25,25,第22课,火烧云,6,writing,write,false,颜,yán,颜色中指物体反射光形成的色彩,颜色,yán sè,本课词语表,yán,同音,,颜料,yán liào,常用补充,yán,同音,料,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0197,3B,7,3B-L25,25,第22课,火烧云,7,writing,write,false,钟,zhōng,计量时间的器具；分钟是时间单位,分钟,fēn zhōng,常用补充,zhōng,同音,,闹钟,nào zhōng,常用补充,zhōng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0198,3B,7,3B-L25,25,第22课,火烧云,8,writing,write,false,武,wǔ,威武中指威严有力量,威武,wēi wǔ,本课词语表,wǔ,同音,,武术,wǔ shù,常用补充,wǔ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0199,3B,7,3B-L25,25,第22课,火烧云,9,writing,write,false,镇,zhèn,镇静中表示安定、不慌乱,镇静,zhèn jìng,本课词语表,zhèn,同音,,小镇,xiǎo zhèn,常用补充,zhèn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0200,3B,7,3B-L25,25,第22课,火烧云,10,writing,write,false,偏,piān,偏偏中表示情况与愿望相反,偏偏,piān piān,本课词语表,piān piān,同音,,偏心,piān xīn,常用补充,piān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0201,3B,7,3B-L26,26,第23课,暴风雨来临之前,1,writing,write,false,临,lín,到来、接近,来临,lái lín,本课词语表,lín,同音,,降临,jiàng lín,常用补充,lín,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0202,3B,7,3B-L26,26,第23课,暴风雨来临之前,2,writing,write,false,越,yuè,越来越中表示程度随着变化加深,越来越,yuè lái yuè,本课正文,yuè yuè,同音,,超越,chāo yuè,常用补充,yuè,同音,超,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0203,3B,7,3B-L26,26,第23课,暴风雨来临之前,3,writing,write,false,闷,mèn,空气不流通、气压低使人不舒畅；这里形容暴雨前空气,沉闷,chén mèn,本课词语表,mèn,同音,,烦闷,fán mèn,常用补充,mèn,同音,烦,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0204,3B,7,3B-L26,26,第23课,暴风雨来临之前,4,writing,write,false,昏,hūn,光线暗、不明亮,昏暗,hūn àn,本课词语表,hūn,同音,,黄昏,huáng hūn,常用补充,hūn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0205,3B,7,3B-L26,26,第23课,暴风雨来临之前,5,writing,write,false,暗,àn,光线少、不明亮,昏暗,hūn àn,本课词语表,àn,同音,,黑暗,hēi àn,常用补充,àn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0206,3B,7,3B-L26,26,第23课,暴风雨来临之前,6,writing,write,false,况,kuàng,事情的状态,情况,qíng kuàng,本课词语表,kuàng,同音,,状况,zhuàng kuàng,常用补充,kuàng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0207,3B,7,3B-L26,26,第23课,暴风雨来临之前,7,writing,write,false,报,bào,传达信息,报信,bào xìn,本课正文,bào,同音,,报告,bào gào,常用补充,bào,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0208,3B,7,3B-L26,26,第23课,暴风雨来临之前,8,writing,write,false,梢,shāo,树枝等细长物的末端,树梢,shù shāo,本课词语表,shāo,同音,,末梢,mò shāo,常用补充,shāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0209,3B,7,3B-L26,26,第23课,暴风雨来临之前,9,writing,write,false,隆,lōng,轰隆隆拟声词组成字，形容雷等巨响,轰隆隆,hōng lōng lōng,本课词语表,lōng lōng,同音,,轰隆,hōng lōng,课内混排页,lōng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0210,3B,7,3B-L27,27,第24课,我们奇妙的世界,1,writing,write,false,呈,chéng,显出、露出,呈现,chéng xiàn,本课词语表,chéng,同音,,呈报,chéng bào,常用补充,chéng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0211,3B,7,3B-L27,27,第24课,我们奇妙的世界,2,writing,write,false,幻,huàn,不真实而变化的景象,变幻,biàn huàn,本课词语表,huàn,同音,,幻想,huàn xiǎng,常用补充,huàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0212,3B,7,3B-L27,27,第24课,我们奇妙的世界,3,writing,write,false,李,lǐ,李树的果实，一种水果,李子,lǐ zi,本课词语表,lǐ,同音,,李树,lǐ shù,常用补充,lǐ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0213,3B,7,3B-L27,27,第24课,我们奇妙的世界,4,writing,write,false,夏,xià,夏天，一年四季之一,夏日,xià rì,本课词语表,xià,同音,,夏天,xià tiān,常用补充,xià,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0214,3B,7,3B-L27,27,第24课,我们奇妙的世界,5,writing,write,false,辉,huī,闪耀的光彩,光辉,guāng huī,本课词语表,huī,同音,,辉煌,huī huáng,常用补充,huī,同音,煌,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0215,3B,7,3B-L27,27,第24课,我们奇妙的世界,6,writing,write,false,芒,máng,光芒指向四周射出的光线,光芒,guāng máng,本课词语表,máng,同音,,芒果,máng guǒ,常用补充,máng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0216,3B,7,3B-L27,27,第24课,我们奇妙的世界,7,writing,write,false,建,jiàn,修建、创立,建造,jiàn zào,本课词语表,jiàn,同音,,建筑,jiàn zhù,常用补充,jiàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0217,3B,7,3B-L27,27,第24课,我们奇妙的世界,8,writing,write,false,柱,zhù,细长直立的物体,冰柱,bīng zhù,本课词语表,zhù,同音,,柱子,zhù zi,常用补充,zhù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0218,3B,7,3B-L27,27,第24课,我们奇妙的世界,9,writing,write,false,剑,jiàn,两面有刃的长条形兵器,刀剑,dāo jiàn,本课词语表,jiàn,同音,,宝剑,bǎo jiàn,常用补充,jiàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0219,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,1,writing,write,false,性,xìng,性子中指性情、脾气,性子,xìng zi,本课词语表,xìng,同音,,性格,xìng gé,常用补充,xìng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0220,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,2,writing,write,false,顾,gù,顾客中指买东西或接受服务的人,顾客,gù kè,本课词语表,gù,同音,,照顾,zhào gu,常用补充,gu,词中轻声，单字保留教材本音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0221,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,3,writing,write,false,夸,kuā,赞扬、说好话,夸奖,kuā jiǎng,本课词语表,kuā,同音,,夸赞,kuā zàn,常用补充,kuā,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0222,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,4,writing,write,false,奖,jiǎng,表扬、鼓励,夸奖,kuā jiǎng,本课词语表,jiǎng,同音,,奖励,jiǎng lì,常用补充,jiǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0223,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,5,writing,write,false,承,chéng,承认中指肯定某个事实,承认,chéng rèn,本课词语表,chéng,同音,,承担,chéng dān,常用补充,chéng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0224,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,6,writing,write,false,袖,xiù,衣服套胳膊的部分,袖子,xiù zi,本课词语表,xiù,同音,,短袖,duǎn xiù,本课正文,xiù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0225,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,7,writing,write,false,衬,chèn,衬衫名称用字；也指垫在里面,衬衫,chèn shān,本课词语表,chèn,同音,,衬衣,chèn yī,常用补充,chèn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0226,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,8,writing,write,false,衫,shān,上衣的名称用字,衬衫,chèn shān,本课词语表,shān,同音,,汗衫,hàn shān,常用补充,shān,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0227,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,9,writing,write,false,负,fù,担负、承担,负责,fù zé,本课词语表,fù,同音,,负担,fù dān,常用补充,fù,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0228,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,10,writing,write,false,责,zé,应承担的事情,负责,fù zé,本课词语表,zé,同音,,责任,zé rèn,常用补充,zé,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0229,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,11,writing,write,false,泄,xiè,放出、排出；泄气在文中指失去信心,泄气,xiè qì,本课词语表,xiè,同音,,发泄,fā xiè,常用补充,xiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0230,3B,8,3B-L28,28,第25课,慢性子裁缝和急性子顾客,12,writing,write,false,恼,nǎo,生气、烦闷,恼怒,nǎo nù,本课词语表,nǎo,同音,,烦恼,fán nǎo,常用补充,nǎo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0231,3B,8,3B-L29,29,第26课,漏,1,writing,write,false,漏,lòu,东西从孔洞或缝隙中落出或流出,漏雨,lòu yǔ,课内混排页,lòu,同音,,漏水,lòu shuǐ,常用补充,lòu,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0232,3B,8,3B-L29,29,第26课,漏,2,writing,write,false,胖,pàng,身体的脂肪较多，与瘦相对,胖子,pàng zi,常用补充,pàng,同音,,肥胖,féi pàng,常用补充,pàng,同音,肥,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0233,3B,8,3B-L29,29,第26课,漏,3,writing,write,false,驴,lǘ,一种似马而较小的家畜,毛驴,máo lǘ,常用补充,lǘ,同音,,驴子,lǘ zi,常用补充,lǘ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0234,3B,8,3B-L29,29,第26课,漏,4,writing,write,false,爪,zhuǎ,兽类、鸟类有尖甲的脚,爪子,zhuǎ zi,常用补充,zhuǎ,同音,,鸡爪,jī zhuǎ,常用补充,zhuǎ,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0235,3B,8,3B-L29,29,第26课,漏,5,writing,write,false,莫,mò,莫非中表示推测、难道,莫非,mò fēi,本课词语表,mò,同音,,莫名其妙,mò míng qí miào,常用补充,mò,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0236,3B,8,3B-L29,29,第26课,漏,6,writing,write,false,厉,lì,严肃、严格或猛烈,厉害,lì hai,本课词语表,lì,同音,,严厉,yán lì,常用补充,lì,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0237,3B,8,3B-L29,29,第26课,漏,7,writing,write,false,害,hài,厉害中表示难以对付、程度很深,厉害,lì hai,本课词语表,hai,词中轻声，单字保留教材本音,,害怕,hài pà,本课词语表,hài,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0238,3B,8,3B-L29,29,第26课,漏,8,writing,write,false,闯,chuǎng,走南闯北中指到处奔走,走南闯北,zǒu nán chuǎng běi,本课词语表,chuǎng,同音,,闯荡,chuǎng dàng,常用补充,chuǎng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0239,3B,8,3B-L29,29,第26课,漏,9,writing,write,false,摸,mō,用手接触、探查,摸索,mō suǒ,常用补充,mō,同音,索,抚摸,fǔ mō,常用补充,mō,同音,抚,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0240,3B,8,3B-L29,29,第26课,漏,10,writing,write,false,歪,wāi,不正、斜着,歪头,wāi tóu,常用补充,wāi,同音,,歪斜,wāi xié,常用补充,wāi,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0241,3B,8,3B-L29,29,第26课,漏,11,writing,write,false,胶,jiāo,能粘住东西的黏性物质,胶水,jiāo shuǐ,常用补充,jiāo,同音,,胶带,jiāo dài,常用补充,jiāo,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0242,3B,8,3B-L29,29,第26课,漏,12,writing,write,false,纵,zòng,猛然向上或向前跳,纵身,zòng shēn,常用补充,zòng,同音,,纵向,zòng xiàng,常用补充,zòng,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0243,3B,8,3B-L31,31,语文园地8,语文园地8,1,writing,write,false,咳,ké,咳嗽的组成字，呼吸器官受刺激后发声排气,咳嗽,ké sou,本课词语表,ké,同音,,干咳,gān ké,常用补充,ké,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0244,3B,8,3B-L31,31,语文园地8,语文园地8,2,writing,write,false,嗽,sòu,咳嗽的组成字，词中通常轻声sou,咳嗽,ké sou,本课词语表,sou,词中轻声，单字保留教材本音,,,,,,,,1,exception,咳嗽可用；干咳嗽是咳嗽类型描述，嗽口也有漱口的规范字问题。,咳嗽可用；干咳嗽是咳嗽类型描述，嗽口也有漱口的规范字问题。,archived_revised_edition,V1.4_20261204
+3B-W-0245,3B,8,3B-L31,31,语文园地8,语文园地8,3,writing,write,false,唠,láo,唠叨指反复地说，词中叨通常轻声dao,唠叨,láo dao,本课词语表,láo,同音,,唠唠叨叨,láo lao dāo dāo,主Agent复审补充词,,同本课目标音,,2,two_words,,词汇化重叠成语，指说个没完，不任意创造叠词；第二个唠按常见词音轻读。,archived_revised_edition,V1.4_20261204
+3B-W-0246,3B,8,3B-L31,31,语文园地8,语文园地8,4,writing,write,false,叨,dāo,唠叨的组成字，词中通常轻声dao,唠叨,láo dao,本课词语表,dao,词中轻声，单字保留教材本音,,唠唠叨叨,láo lao dāo dāo,主Agent复审补充词,,同本课目标音,,2,two_words,,词汇化成语，叨在其中读dāo；与唠叨中的正常轻声分列。,archived_revised_edition,V1.4_20261204
+3B-W-0247,3B,8,3B-L31,31,语文园地8,语文园地8,5,writing,write,false,吆,yāo,大声喊叫,吆喝,yāo he,本课词语表,yāo,同音,,吆五喝六,yāo wǔ hè liù,主Agent复审补充词,,同本课目标音,,2,two_words,,常用成语，指大声呼喝、发号施令；需说明用法，喝在此读hè。,archived_revised_edition,V1.4_20261204
+3B-W-0248,3B,8,3B-L31,31,语文园地8,语文园地8,6,writing,write,false,讽,fěng,用含蓄的话指责或嘲笑,讽刺,fěng cì,本课词语表,fěng,同音,,嘲讽,cháo fěng,常用补充,fěng,同音,嘲,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0249,3B,8,3B-L31,31,语文园地8,语文园地8,7,writing,write,false,诫,jiè,警告、劝人不要做某事,告诫,gào jiè,本课词语表,jiè,同音,,劝诫,quàn jiè,常用补充,jiè,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
+3B-W-0250,3B,8,3B-L31,31,语文园地8,语文园地8,8,writing,write,false,辩,biàn,说明不同意见并据理争论,辩论,biàn lùn,本课词语表,biàn,同音,,分辩,fēn biàn,常用补充,biàn,同音,,2,two_words,,,archived_revised_edition,V1.4_20261204
