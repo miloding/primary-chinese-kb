@@ -1,0 +1,251 @@
+﻿entry_id,book,unit,lesson_id,lesson,lesson_title,entry_order,book_order,word,pronunciation,meaning,edition_status,data_version
+3A-V-0001,3A,1,3A-L01,第1课,大青树下的小学,1,1,山坡,shān pō,山上倾斜的地面,archived_revised_edition,V1.4_20261204
+3A-V-0002,3A,1,3A-L01,第1课,大青树下的小学,2,2,学校,xué xiào,有计划进行教育教学的机构,archived_revised_edition,V1.4_20261204
+3A-V-0003,3A,1,3A-L01,第1课,大青树下的小学,3,3,飘扬,piāo yáng,随风摆动、飞扬,archived_revised_edition,V1.4_20261204
+3A-V-0004,3A,1,3A-L01,第1课,大青树下的小学,4,4,课文,kè wén,教材中供学习的文章,archived_revised_edition,V1.4_20261204
+3A-V-0005,3A,1,3A-L01,第1课,大青树下的小学,5,5,声音,shēng yīn,物体振动产生、可以被听见的声响,archived_revised_edition,V1.4_20261204
+3A-V-0006,3A,1,3A-L01,第1课,大青树下的小学,6,6,招引,zhāo yǐn,吸引、引来,archived_revised_edition,V1.4_20261204
+3A-V-0007,3A,1,3A-L01,第1课,大青树下的小学,7,7,热闹,rè nao,人多、气氛活跃,archived_revised_edition,V1.4_20261204
+3A-V-0008,3A,1,3A-L01,第1课,大青树下的小学,8,8,古老,gǔ lǎo,经历的年代很久远,archived_revised_edition,V1.4_20261204
+3A-V-0009,3A,1,3A-L01,第1课,大青树下的小学,9,9,粗壮,cū zhuàng,粗大而结实有力,archived_revised_edition,V1.4_20261204
+3A-V-0010,3A,1,3A-L01,第1课,大青树下的小学,10,10,枝干,zhī gàn,树木的枝条和主干,archived_revised_edition,V1.4_20261204
+3A-V-0011,3A,1,3A-L01,第1课,大青树下的小学,11,11,洁白,jié bái,干净而白,archived_revised_edition,V1.4_20261204
+3A-V-0012,3A,1,3A-L02,第2课,花的学校,1,12,轰响,hōng xiǎng,发出巨大的响声,archived_revised_edition,V1.4_20261204
+3A-V-0013,3A,1,3A-L02,第2课,花的学校,2,13,阵雨,zhèn yǔ,时间较短、来去较快的雨,archived_revised_edition,V1.4_20261204
+3A-V-0014,3A,1,3A-L02,第2课,花的学校,3,14,湿润,shī rùn,含有适量水分，不干燥,archived_revised_edition,V1.4_20261204
+3A-V-0015,3A,1,3A-L02,第2课,花的学校,4,15,风笛,fēng dí,一种利用风袋供气的吹奏乐器,archived_revised_edition,V1.4_20261204
+3A-V-0016,3A,1,3A-L02,第2课,花的学校,5,16,狂欢,kuáng huān,尽情地欢乐,archived_revised_edition,V1.4_20261204
+3A-V-0017,3A,1,3A-L02,第2课,花的学校,6,17,觉得,jué de,产生某种感觉或想法,archived_revised_edition,V1.4_20261204
+3A-V-0018,3A,1,3A-L02,第2课,花的学校,7,18,功课,gōng kè,学生要学习的知识、完成的作业,archived_revised_edition,V1.4_20261204
+3A-V-0019,3A,1,3A-L02,第2课,花的学校,8,19,放学,fàng xué,学校一天或半天的课程结束，学生离校,archived_revised_edition,V1.4_20261204
+3A-V-0020,3A,1,3A-L02,第2课,花的学校,9,20,老师,lǎo shī,教学生知识、技能的人,archived_revised_edition,V1.4_20261204
+3A-V-0021,3A,1,3A-L02,第2课,花的学校,10,21,急急忙忙,jí jí máng máng,因着急而动作很快的样子,archived_revised_edition,V1.4_20261204
+3A-V-0022,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,1,22,秋风,qiū fēng,秋天的风,archived_revised_edition,V1.4_20261204
+3A-V-0023,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,2,23,放晴,fàng qíng,阴雨天转为晴天,archived_revised_edition,V1.4_20261204
+3A-V-0024,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,3,24,明朗,míng lǎng,光线充足、明亮开阔,archived_revised_edition,V1.4_20261204
+3A-V-0025,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,4,25,地面,dì miàn,大地的表面,archived_revised_edition,V1.4_20261204
+3A-V-0026,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,5,26,亮晶晶,liàng jīng jīng,明亮闪光的样子,archived_revised_edition,V1.4_20261204
+3A-V-0027,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,6,27,落叶,luò yè,从植物上掉落的叶子,archived_revised_edition,V1.4_20261204
+3A-V-0028,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,7,28,图案,tú àn,经过设计的花纹或图形,archived_revised_edition,V1.4_20261204
+3A-V-0029,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,8,29,闪闪发光,shǎn shǎn fā guāng,不断闪出亮光,archived_revised_edition,V1.4_20261204
+3A-V-0030,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,9,30,尽头,jìn tóu,到头的地方,archived_revised_edition,V1.4_20261204
+3A-V-0031,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,10,31,排列,pái liè,按一定次序摆放,archived_revised_edition,V1.4_20261204
+3A-V-0032,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,11,32,规则,guī zé,这里指排列有规律、有一定的条理,archived_revised_edition,V1.4_20261204
+3A-V-0033,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,12,33,凌乱,líng luàn,杂乱，没有整齐的次序,archived_revised_edition,V1.4_20261204
+3A-V-0034,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,13,34,歌唱,gē chàng,唱歌,archived_revised_edition,V1.4_20261204
+3A-V-0035,3A,2,3A-L05,第5课,铺满金色巴掌的水泥道,14,35,迟到,chí dào,晚于规定的时间到达,archived_revised_edition,V1.4_20261204
+3A-V-0036,3A,2,3A-L06,第6课,秋天的雨,1,36,秋天,qiū tiān,夏季之后、冬季之前的季节,archived_revised_edition,V1.4_20261204
+3A-V-0037,3A,2,3A-L06,第6课,秋天的雨,2,37,清凉,qīng liáng,凉快而使人舒服,archived_revised_edition,V1.4_20261204
+3A-V-0038,3A,2,3A-L06,第6课,秋天的雨,3,38,炎热,yán rè,天气很热,archived_revised_edition,V1.4_20261204
+3A-V-0039,3A,2,3A-L06,第6课,秋天的雨,4,39,枫树,fēng shù,一种秋季叶子常变红的落叶乔木,archived_revised_edition,V1.4_20261204
+3A-V-0040,3A,2,3A-L06,第6课,秋天的雨,5,40,邮票,yóu piào,贴在邮件上、证明邮资已付的凭证,archived_revised_edition,V1.4_20261204
+3A-V-0041,3A,2,3A-L06,第6课,秋天的雨,6,41,凉爽,liáng shuǎng,凉快而舒适,archived_revised_edition,V1.4_20261204
+3A-V-0042,3A,2,3A-L06,第6课,秋天的雨,7,42,果树,guǒ shù,能结出可供食用果实的树,archived_revised_edition,V1.4_20261204
+3A-V-0043,3A,2,3A-L06,第6课,秋天的雨,8,43,菊花,jú huā,一种多在秋季开放的花,archived_revised_edition,V1.4_20261204
+3A-V-0044,3A,2,3A-L06,第6课,秋天的雨,9,44,仙子,xiān zi,神话中的仙人，常指女性,archived_revised_edition,V1.4_20261204
+3A-V-0045,3A,2,3A-L06,第6课,秋天的雨,10,45,频频,pín pín,一次又一次，接连不断,archived_revised_edition,V1.4_20261204
+3A-V-0046,3A,2,3A-L06,第6课,秋天的雨,11,46,气味,qì wèi,鼻子可以闻到的味道,archived_revised_edition,V1.4_20261204
+3A-V-0047,3A,2,3A-L06,第6课,秋天的雨,12,47,香甜,xiāng tián,气味香、味道甜,archived_revised_edition,V1.4_20261204
+3A-V-0048,3A,2,3A-L06,第6课,秋天的雨,13,48,松果,sōng guǒ,松树结出的球果,archived_revised_edition,V1.4_20261204
+3A-V-0049,3A,2,3A-L06,第6课,秋天的雨,14,49,丰收,fēng shōu,农作物等收获丰富,archived_revised_edition,V1.4_20261204
+3A-V-0050,3A,3,3A-L08,第8课,总也倒不了的老屋,1,50,门板,mén bǎn,门上较平的板状部分,archived_revised_edition,V1.4_20261204
+3A-V-0051,3A,3,3A-L08,第8课,总也倒不了的老屋,2,51,准备,zhǔn bèi,预先安排或打算做某事,archived_revised_edition,V1.4_20261204
+3A-V-0052,3A,3,3A-L08,第8课,总也倒不了的老屋,3,52,旁边,páng biān,附近、靠边的位置,archived_revised_edition,V1.4_20261204
+3A-V-0053,3A,3,3A-L08,第8课,总也倒不了的老屋,4,53,暴风雨,bào fēng yǔ,伴随猛烈大风的雨,archived_revised_edition,V1.4_20261204
+3A-V-0054,3A,3,3A-L08,第8课,总也倒不了的老屋,5,54,安心,ān xīn,心情安定，没有忧虑,archived_revised_edition,V1.4_20261204
+3A-V-0055,3A,3,3A-L08,第8课,总也倒不了的老屋,6,55,低头,dī tóu,把头向下垂,archived_revised_edition,V1.4_20261204
+3A-V-0056,3A,3,3A-L08,第8课,总也倒不了的老屋,7,56,吃力,chī lì,做事费力、不轻松,archived_revised_edition,V1.4_20261204
+3A-V-0057,3A,3,3A-L08,第8课,总也倒不了的老屋,8,57,再见,zài jiàn,分别时希望以后再见面的告别语,archived_revised_edition,V1.4_20261204
+3A-V-0058,3A,3,3A-L08,第8课,总也倒不了的老屋,9,58,母鸡,mǔ jī,雌性的鸡,archived_revised_edition,V1.4_20261204
+3A-V-0059,3A,3,3A-L08,第8课,总也倒不了的老屋,10,59,注意,zhù yì,把心思集中到某人或某事上,archived_revised_edition,V1.4_20261204
+3A-V-0060,3A,3,3A-L08,第8课,总也倒不了的老屋,11,60,屋子,wū zi,房间或房屋,archived_revised_edition,V1.4_20261204
+3A-V-0061,3A,3,3A-L08,第8课,总也倒不了的老屋,12,61,漂亮,piào liang,好看、美观,archived_revised_edition,V1.4_20261204
+3A-V-0062,3A,3,3A-L08,第8课,总也倒不了的老屋,13,62,意思,yì si,本课指觉得有趣、有意味,archived_revised_edition,V1.4_20261204
+3A-V-0063,3A,3,3A-L08,第8课,总也倒不了的老屋,14,63,因此,yīn cǐ,因为这个原因，表示结果,archived_revised_edition,V1.4_20261204
+3A-V-0064,3A,3,3A-L11,语文园地3,语文园地3,1,64,恒心,héng xīn,长期坚持做事、不轻易改变的决心,archived_revised_edition,V1.4_20261204
+3A-V-0065,3A,3,3A-L11,语文园地3,语文园地3,2,65,神圣,shén shèng,崇高而值得尊敬,archived_revised_edition,V1.4_20261204
+3A-V-0066,3A,3,3A-L11,语文园地3,语文园地3,3,66,萌发,méng fā,植物开始发芽；也指想法开始产生,archived_revised_edition,V1.4_20261204
+3A-V-0067,3A,3,3A-L11,语文园地3,语文园地3,4,67,妥当,tuǒ dang,合适、稳妥,archived_revised_edition,V1.4_20261204
+3A-V-0068,3A,3,3A-L11,语文园地3,语文园地3,5,68,车轴,chē zhóu,穿过车轮中心、支撑车轮转动的轴,archived_revised_edition,V1.4_20261204
+3A-V-0069,3A,3,3A-L11,语文园地3,语文园地3,6,69,阁楼,gé lóu,较高楼层或屋顶下的小楼层,archived_revised_edition,V1.4_20261204
+3A-V-0070,3A,3,3A-L11,语文园地3,语文园地3,7,70,培植,péi zhí,栽种并细心照料植物,archived_revised_edition,V1.4_20261204
+3A-V-0071,3A,3,3A-L11,语文园地3,语文园地3,8,71,厘米,lí mǐ,长度单位，一厘米等于一米的百分之一,archived_revised_edition,V1.4_20261204
+3A-V-0072,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,1,72,葫芦,hú lu,一种藤本植物，也指它的果实,archived_revised_edition,V1.4_20261204
+3A-V-0073,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,2,73,声明,shēng míng,公开说明自己的立场、态度或事实,archived_revised_edition,V1.4_20261204
+3A-V-0074,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,3,74,神仙,shén xiān,神话中具有特殊本领的人物,archived_revised_edition,V1.4_20261204
+3A-V-0075,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,4,75,普通,pǔ tōng,平常、一般,archived_revised_edition,V1.4_20261204
+3A-V-0076,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,5,76,让步,ràng bù,在争执或意见不同时作些退让,archived_revised_edition,V1.4_20261204
+3A-V-0077,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,6,77,条件,tiáo jiàn,做成某事所需的因素或要求,archived_revised_edition,V1.4_20261204
+3A-V-0078,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,7,78,指甲,zhǐ jia,手指末端坚硬的角质片,archived_revised_edition,V1.4_20261204
+3A-V-0079,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,8,79,得到,dé dào,获得,archived_revised_edition,V1.4_20261204
+3A-V-0080,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,9,80,衣服,yī fu,穿在身上遮体、保暖等的物品,archived_revised_edition,V1.4_20261204
+3A-V-0081,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,10,81,所以,suǒ yǐ,表示前面原因引出的结果,archived_revised_edition,V1.4_20261204
+3A-V-0082,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,11,82,要是,yào shì,如果，表示假设,archived_revised_edition,V1.4_20261204
+3A-V-0083,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,12,83,可怜,kě lián,值得同情,archived_revised_edition,V1.4_20261204
+3A-V-0084,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,13,84,最好,zuì hǎo,本课指比较理想的做法，常用来提出建议,archived_revised_edition,V1.4_20261204
+3A-V-0085,3A,4,3A-L12,第11课,宝葫芦的秘密（节选）,14,85,科学,kē xué,反映自然、社会等规律的知识体系和研究活动,archived_revised_edition,V1.4_20261204
+3A-V-0086,3A,4,3A-L13,第12课,在牛肚子里旅行,1,86,旅行,lǚ xíng,到外地游览或行走,archived_revised_edition,V1.4_20261204
+3A-V-0087,3A,4,3A-L13,第12课,在牛肚子里旅行,2,87,要好,yào hǎo,关系亲密、友好,archived_revised_edition,V1.4_20261204
+3A-V-0088,3A,4,3A-L13,第12课,在牛肚子里旅行,3,88,答应,dā ying,同意或回答别人的话,archived_revised_edition,V1.4_20261204
+3A-V-0089,3A,4,3A-L13,第12课,在牛肚子里旅行,4,89,做梦,zuò mèng,睡觉时产生梦境,archived_revised_edition,V1.4_20261204
+3A-V-0090,3A,4,3A-L13,第12课,在牛肚子里旅行,5,90,来得及,lái de jí,还有时间做某事,archived_revised_edition,V1.4_20261204
+3A-V-0091,3A,4,3A-L13,第12课,在牛肚子里旅行,6,91,救命,jiù mìng,使生命脱离危险,archived_revised_edition,V1.4_20261204
+3A-V-0092,3A,4,3A-L13,第12课,在牛肚子里旅行,7,92,大吃一惊,dà chī yī jīng,感到非常惊讶,archived_revised_edition,V1.4_20261204
+3A-V-0093,3A,4,3A-L13,第12课,在牛肚子里旅行,8,93,尾巴,wěi ba,动物身体后部突出的部分,archived_revised_edition,V1.4_20261204
+3A-V-0094,3A,4,3A-L13,第12课,在牛肚子里旅行,9,94,牙齿,yá chǐ,口腔中用来咬、切、磨食物的坚硬器官,archived_revised_edition,V1.4_20261204
+3A-V-0095,3A,4,3A-L13,第12课,在牛肚子里旅行,10,95,肚皮,dù pí,腹部的外面，口语中也指肚子,archived_revised_edition,V1.4_20261204
+3A-V-0096,3A,4,3A-L13,第12课,在牛肚子里旅行,11,96,食物,shí wù,供人或动物吃的东西,archived_revised_edition,V1.4_20261204
+3A-V-0097,3A,4,3A-L13,第12课,在牛肚子里旅行,12,97,消化,xiāo huà,食物在体内被分解、吸收的过程,archived_revised_edition,V1.4_20261204
+3A-V-0098,3A,4,3A-L13,第12课,在牛肚子里旅行,13,98,当然,dāng rán,合乎道理或常理，应当如此,archived_revised_edition,V1.4_20261204
+3A-V-0099,3A,4,3A-L13,第12课,在牛肚子里旅行,14,99,刚才,gāng cái,不久以前的一小段时间,archived_revised_edition,V1.4_20261204
+3A-V-0100,3A,4,3A-L13,第12课,在牛肚子里旅行,15,100,知觉,zhī jué,对外界事物的感觉、意识,archived_revised_edition,V1.4_20261204
+3A-V-0101,3A,4,3A-L13,第12课,在牛肚子里旅行,16,101,光亮,guāng liàng,明亮的光,archived_revised_edition,V1.4_20261204
+3A-V-0102,3A,4,3A-L15,语文园地4,语文园地4,1,102,申请,shēn qǐng,向有关方面说明理由并提出请求,archived_revised_edition,V1.4_20261204
+3A-V-0103,3A,4,3A-L15,语文园地4,语文园地4,2,103,介绍,jiè shào,使别人了解人或事物,archived_revised_edition,V1.4_20261204
+3A-V-0104,3A,4,3A-L15,语文园地4,语文园地4,3,104,主旨,zhǔ zhǐ,主要的意思或目的,archived_revised_edition,V1.4_20261204
+3A-V-0105,3A,4,3A-L15,语文园地4,语文园地4,4,105,占领,zhàn lǐng,取得并控制某个地方,archived_revised_edition,V1.4_20261204
+3A-V-0106,3A,4,3A-L15,语文园地4,语文园地4,5,106,乏力,fá lì,没有力气,archived_revised_edition,V1.4_20261204
+3A-V-0107,3A,5,3A-L16,第14课,搭船的鸟,1,107,母亲,mǔ qīn,妈妈,archived_revised_edition,V1.4_20261204
+3A-V-0108,3A,5,3A-L16,第14课,搭船的鸟,2,108,外祖父,wài zǔ fù,母亲的父亲,archived_revised_edition,V1.4_20261204
+3A-V-0109,3A,5,3A-L16,第14课,搭船的鸟,3,109,船夫,chuán fū,以撑船、划船等为工作的人,archived_revised_edition,V1.4_20261204
+3A-V-0110,3A,5,3A-L16,第14课,搭船的鸟,4,110,羽毛,yǔ máo,鸟身上覆盖的毛,archived_revised_edition,V1.4_20261204
+3A-V-0111,3A,5,3A-L16,第14课,搭船的鸟,5,111,翠绿,cuì lǜ,鲜明的绿色,archived_revised_edition,V1.4_20261204
+3A-V-0112,3A,5,3A-L16,第14课,搭船的鸟,6,112,静悄悄,jìng qiāo qiāo,没有声音、很安静的样子,archived_revised_edition,V1.4_20261204
+3A-V-0113,3A,5,3A-L16,第14课,搭船的鸟,7,113,翠鸟,cuì niǎo,一种羽毛颜色鲜艳、常在水边捕鱼的鸟,archived_revised_edition,V1.4_20261204
+3A-V-0114,3A,5,3A-L16,第14课,搭船的鸟,8,114,捕鱼,bǔ yú,捕捉鱼,archived_revised_edition,V1.4_20261204
+3A-V-0115,3A,5,3A-L17,第15课,金色的草地,1,115,草地,cǎo dì,长着草的地面,archived_revised_edition,V1.4_20261204
+3A-V-0116,3A,5,3A-L17,第15课,金色的草地,2,116,蒲公英,pú gōng yīng,一种会开黄花、种子有白色绒毛的草本植物,archived_revised_edition,V1.4_20261204
+3A-V-0117,3A,5,3A-L17,第15课,金色的草地,3,117,盛开,shèng kāi,花开得茂盛,archived_revised_edition,V1.4_20261204
+3A-V-0118,3A,5,3A-L17,第15课,金色的草地,4,118,玩耍,wán shuǎ,做游戏或进行轻松的活动,archived_revised_edition,V1.4_20261204
+3A-V-0119,3A,5,3A-L17,第15课,金色的草地,5,119,一本正经,yī běn zhèng jīng,态度严肃认真的样子,archived_revised_edition,V1.4_20261204
+3A-V-0120,3A,5,3A-L17,第15课,金色的草地,6,120,使劲,shǐ jìn,用力,archived_revised_edition,V1.4_20261204
+3A-V-0121,3A,5,3A-L17,第15课,金色的草地,7,121,钓鱼,diào yú,用钩、线等工具捕鱼,archived_revised_edition,V1.4_20261204
+3A-V-0122,3A,5,3A-L17,第15课,金色的草地,8,122,观察,guān chá,有目的地仔细看,archived_revised_edition,V1.4_20261204
+3A-V-0123,3A,5,3A-L17,第15课,金色的草地,9,123,合拢,hé lǒng,由分开到合在一起,archived_revised_edition,V1.4_20261204
+3A-V-0124,3A,5,3A-L17,第15课,金色的草地,10,124,张开,zhāng kāi,使合着的东西分开,archived_revised_edition,V1.4_20261204
+3A-V-0125,3A,5,3A-L17,第15课,金色的草地,11,125,喜爱,xǐ ài,喜欢、爱好,archived_revised_edition,V1.4_20261204
+3A-V-0126,3A,6,3A-L18,第16课,富饶的西沙群岛,1,126,风景,fēng jǐng,自然环境所呈现的景象,archived_revised_edition,V1.4_20261204
+3A-V-0127,3A,6,3A-L18,第16课,富饶的西沙群岛,2,127,优美,yōu měi,美好、悦目,archived_revised_edition,V1.4_20261204
+3A-V-0128,3A,6,3A-L18,第16课,富饶的西沙群岛,3,128,物产,wù chǎn,某地出产的天然物品或产品,archived_revised_edition,V1.4_20261204
+3A-V-0129,3A,6,3A-L18,第16课,富饶的西沙群岛,4,129,交错,jiāo cuò,相互交叉、错杂,archived_revised_edition,V1.4_20261204
+3A-V-0130,3A,6,3A-L18,第16课,富饶的西沙群岛,5,130,岩石,yán shí,构成地壳的坚硬矿物集合体,archived_revised_edition,V1.4_20261204
+3A-V-0131,3A,6,3A-L18,第16课,富饶的西沙群岛,6,131,鹿角,lù jiǎo,鹿头上长出的角,archived_revised_edition,V1.4_20261204
+3A-V-0132,3A,6,3A-L18,第16课,富饶的西沙群岛,7,132,成群结队,chéng qún jié duì,许多聚集在一起,archived_revised_edition,V1.4_20261204
+3A-V-0133,3A,6,3A-L18,第16课,富饶的西沙群岛,8,133,布满,bù mǎn,遍及某个空间或表面,archived_revised_edition,V1.4_20261204
+3A-V-0134,3A,6,3A-L18,第16课,富饶的西沙群岛,9,134,条纹,tiáo wén,条状的花纹,archived_revised_edition,V1.4_20261204
+3A-V-0135,3A,6,3A-L18,第16课,富饶的西沙群岛,10,135,周身,zhōu shēn,全身,archived_revised_edition,V1.4_20261204
+3A-V-0136,3A,6,3A-L18,第16课,富饶的西沙群岛,11,136,皮球,pí qiú,用皮、橡胶等制成的有弹性的球,archived_revised_edition,V1.4_20261204
+3A-V-0137,3A,6,3A-L18,第16课,富饶的西沙群岛,12,137,茂密,mào mì,草木繁多而密集,archived_revised_edition,V1.4_20261204
+3A-V-0138,3A,6,3A-L18,第16课,富饶的西沙群岛,13,138,肥料,féi liào,给植物补充养分的物质,archived_revised_edition,V1.4_20261204
+3A-V-0139,3A,6,3A-L18,第16课,富饶的西沙群岛,14,139,祖国,zǔ guó,自己的国家,archived_revised_edition,V1.4_20261204
+3A-V-0140,3A,6,3A-L18,第16课,富饶的西沙群岛,15,140,事业,shì yè,人们从事的、具有一定目标和意义的工作,archived_revised_edition,V1.4_20261204
+3A-V-0141,3A,6,3A-L18,第16课,富饶的西沙群岛,16,141,发展,fā zhǎn,由小到大、由简单到复杂地变化,archived_revised_edition,V1.4_20261204
+3A-V-0142,3A,6,3A-L19,第17课,海滨小城,1,142,海滨,hǎi bīn,海边,archived_revised_edition,V1.4_20261204
+3A-V-0143,3A,6,3A-L19,第17课,海滨小城,2,143,街道,jiē dào,城镇中供通行的道路，也包括两旁的房屋区域,archived_revised_edition,V1.4_20261204
+3A-V-0144,3A,6,3A-L19,第17课,海滨小城,3,144,交界,jiāo jiè,两个地区相连接的地方,archived_revised_edition,V1.4_20261204
+3A-V-0145,3A,6,3A-L19,第17课,海滨小城,4,145,水平线,shuǐ píng xiàn,与水平面平行的直线；文中指海天相接的远处界线,archived_revised_edition,V1.4_20261204
+3A-V-0146,3A,6,3A-L19,第17课,海滨小城,5,146,机帆船,jī fān chuán,装有发动机并有帆的船,archived_revised_edition,V1.4_20261204
+3A-V-0147,3A,6,3A-L19,第17课,海滨小城,6,147,来来往往,lái lái wǎng wǎng,不断地来和去,archived_revised_edition,V1.4_20261204
+3A-V-0148,3A,6,3A-L19,第17课,海滨小城,7,148,朝阳,zhāo yáng,初升的太阳,archived_revised_edition,V1.4_20261204
+3A-V-0149,3A,6,3A-L19,第17课,海滨小城,8,149,渔民,yú mín,以捕鱼为生的人,archived_revised_edition,V1.4_20261204
+3A-V-0150,3A,6,3A-L19,第17课,海滨小城,9,150,贝壳,bèi ké,贝类身体外面的硬壳,archived_revised_edition,V1.4_20261204
+3A-V-0151,3A,6,3A-L19,第17课,海滨小城,10,151,理睬,lǐ cǎi,理会、回应,archived_revised_edition,V1.4_20261204
+3A-V-0152,3A,6,3A-L19,第17课,海滨小城,11,152,汽笛,qì dí,用蒸汽或压缩空气发声的信号装置,archived_revised_edition,V1.4_20261204
+3A-V-0153,3A,6,3A-L19,第17课,海滨小城,12,153,出海,chū hǎi,离开陆地到海上去,archived_revised_edition,V1.4_20261204
+3A-V-0154,3A,6,3A-L19,第17课,海滨小城,13,154,银光闪闪,yín guāng shǎn shǎn,像银子一样不断闪出亮光,archived_revised_edition,V1.4_20261204
+3A-V-0155,3A,6,3A-L19,第17课,海滨小城,14,155,庭院,tíng yuàn,房屋前后或中间的院子,archived_revised_edition,V1.4_20261204
+3A-V-0156,3A,6,3A-L19,第17课,海滨小城,15,156,散发,sàn fā,向周围发出、扩散,archived_revised_edition,V1.4_20261204
+3A-V-0157,3A,6,3A-L19,第17课,海滨小城,16,157,打扫,dǎ sǎo,清除垃圾、尘土，使环境干净,archived_revised_edition,V1.4_20261204
+3A-V-0158,3A,6,3A-L19,第17课,海滨小城,17,158,干净,gān jing,没有污垢、尘土等,archived_revised_edition,V1.4_20261204
+3A-V-0159,3A,6,3A-L20,第18课,美丽的小兴安岭,1,159,东北,dōng běi,东和北之间的方向；文中指我国东北地区,archived_revised_edition,V1.4_20261204
+3A-V-0160,3A,6,3A-L20,第18课,美丽的小兴安岭,2,160,密密层层,mì mì céng céng,数量多、排列紧密、层次重叠的样子,archived_revised_edition,V1.4_20261204
+3A-V-0161,3A,6,3A-L20,第18课,美丽的小兴安岭,3,161,严严实实,yán yán shí shí,遮盖或包围得紧密，没有空隙,archived_revised_edition,V1.4_20261204
+3A-V-0162,3A,6,3A-L20,第18课,美丽的小兴安岭,4,162,视线,shì xiàn,眼睛看东西时所对的方向,archived_revised_edition,V1.4_20261204
+3A-V-0163,3A,6,3A-L20,第18课,美丽的小兴安岭,5,163,山谷,shān gǔ,两山之间低下的地带,archived_revised_edition,V1.4_20261204
+3A-V-0164,3A,6,3A-L20,第18课,美丽的小兴安岭,6,164,起来,qǐ lái,本课放在动词后，表示动作开始或事物显现,archived_revised_edition,V1.4_20261204
+3A-V-0165,3A,6,3A-L20,第18课,美丽的小兴安岭,7,165,照射,zhào shè,光线射到物体上,archived_revised_edition,V1.4_20261204
+3A-V-0166,3A,6,3A-L20,第18课,美丽的小兴安岭,8,166,各种各样,gè zhǒng gè yàng,种类或样式很多,archived_revised_edition,V1.4_20261204
+3A-V-0167,3A,6,3A-L20,第18课,美丽的小兴安岭,9,167,花坛,huā tán,种植花卉的有一定形状的小块地,archived_revised_edition,V1.4_20261204
+3A-V-0168,3A,6,3A-L20,第18课,美丽的小兴安岭,10,168,显得,xiǎn de,表现出某种样子,archived_revised_edition,V1.4_20261204
+3A-V-0169,3A,6,3A-L20,第18课,美丽的小兴安岭,11,169,苍翠,cāng cuì,草木深绿、茂盛,archived_revised_edition,V1.4_20261204
+3A-V-0170,3A,6,3A-L20,第18课,美丽的小兴安岭,12,170,药材,yào cái,可用来制药的原料,archived_revised_edition,V1.4_20261204
+3A-V-0171,3A,6,3A-L20,第18课,美丽的小兴安岭,13,171,捕捉,bǔ zhuō,抓住,archived_revised_edition,V1.4_20261204
+3A-V-0172,3A,6,3A-L20,第18课,美丽的小兴安岭,14,172,野兔,yě tù,生活在野外的兔子,archived_revised_edition,V1.4_20261204
+3A-V-0173,3A,6,3A-L20,第18课,美丽的小兴安岭,15,173,景色,jǐng sè,景象、风光,archived_revised_edition,V1.4_20261204
+3A-V-0174,3A,6,3A-L20,第18课,美丽的小兴安岭,16,174,宝库,bǎo kù,储藏珍贵物品的地方；文中比喻资源丰富的地方,archived_revised_edition,V1.4_20261204
+3A-V-0175,3A,7,3A-L23,第21课,大自然的声音,1,175,大自然,dà zì rán,自然界的总称,archived_revised_edition,V1.4_20261204
+3A-V-0176,3A,7,3A-L23,第21课,大自然的声音,2,176,美妙,měi miào,美好而奇妙,archived_revised_edition,V1.4_20261204
+3A-V-0177,3A,7,3A-L23,第21课,大自然的声音,3,177,音乐家,yīn yuè jiā,在音乐创作或表演等方面有较高成就的人,archived_revised_edition,V1.4_20261204
+3A-V-0178,3A,7,3A-L23,第21课,大自然的声音,4,178,手风琴,shǒu fēng qín,用双手拉动风箱并弹奏的键盘乐器,archived_revised_edition,V1.4_20261204
+3A-V-0179,3A,7,3A-L23,第21课,大自然的声音,5,179,歌手,gē shǒu,唱歌的人,archived_revised_edition,V1.4_20261204
+3A-V-0180,3A,7,3A-L23,第21课,大自然的声音,6,180,感受,gǎn shòu,接触事物后产生的感觉或体会,archived_revised_edition,V1.4_20261204
+3A-V-0181,3A,7,3A-L23,第21课,大自然的声音,7,181,温柔,wēn róu,本课形容声音柔和、不强烈,archived_revised_edition,V1.4_20261204
+3A-V-0182,3A,7,3A-L23,第21课,大自然的声音,8,182,合奏,hé zòu,多种乐器一起演奏,archived_revised_edition,V1.4_20261204
+3A-V-0183,3A,7,3A-L23,第21课,大自然的声音,9,183,充满,chōng mǎn,完全占据或到处都有,archived_revised_edition,V1.4_20261204
+3A-V-0184,3A,7,3A-L23,第21课,大自然的声音,10,184,威力,wēi lì,强大的力量,archived_revised_edition,V1.4_20261204
+3A-V-0185,3A,7,3A-L23,第21课,大自然的声音,11,185,乐器,yuè qì,能演奏音乐的器具,archived_revised_edition,V1.4_20261204
+3A-V-0186,3A,7,3A-L23,第21课,大自然的声音,12,186,屋顶,wū dǐng,房屋顶部的覆盖部分,archived_revised_edition,V1.4_20261204
+3A-V-0187,3A,7,3A-L23,第21课,大自然的声音,13,187,河流,hé liú,在陆地表面流动的水道,archived_revised_edition,V1.4_20261204
+3A-V-0188,3A,7,3A-L23,第21课,大自然的声音,14,188,轻快,qīng kuài,轻松、流畅,archived_revised_edition,V1.4_20261204
+3A-V-0189,3A,7,3A-L23,第21课,大自然的声音,15,189,合唱,hé chàng,多人分声部或共同演唱,archived_revised_edition,V1.4_20261204
+3A-V-0190,3A,7,3A-L23,第21课,大自然的声音,16,190,水塘,shuǐ táng,积水的池塘,archived_revised_edition,V1.4_20261204
+3A-V-0191,3A,7,3A-L24,第22课,读不完的大书,1,191,昆虫,kūn chóng,身体通常分头、胸、腹三部分、成虫有六条腿的一类动物,archived_revised_edition,V1.4_20261204
+3A-V-0192,3A,7,3A-L24,第22课,读不完的大书,2,192,万物,wàn wù,各种各样的事物,archived_revised_edition,V1.4_20261204
+3A-V-0193,3A,7,3A-L24,第22课,读不完的大书,3,193,沉思,chén sī,深入地思考,archived_revised_edition,V1.4_20261204
+3A-V-0194,3A,7,3A-L24,第22课,读不完的大书,4,194,搬家,bān jiā,从原来的住处迁到别处,archived_revised_edition,V1.4_20261204
+3A-V-0195,3A,7,3A-L24,第22课,读不完的大书,5,195,井然有序,jǐng rán yǒu xù,整齐而有条理,archived_revised_edition,V1.4_20261204
+3A-V-0196,3A,7,3A-L24,第22课,读不完的大书,6,196,精神,jīng shén,本课指勇敢、忠贞的思想品质和内在力量,archived_revised_edition,V1.4_20261204
+3A-V-0197,3A,7,3A-L24,第22课,读不完的大书,7,197,植物,zhí wù,通常能利用光合作用制造养分的一大类生物,archived_revised_edition,V1.4_20261204
+3A-V-0198,3A,7,3A-L24,第22课,读不完的大书,8,198,千姿百态,qiān zī bǎi tài,姿态、形状多种多样,archived_revised_edition,V1.4_20261204
+3A-V-0199,3A,7,3A-L24,第22课,读不完的大书,9,199,鲜美,xiān měi,食物新鲜、味道好；本课形容刚摘下的果子,archived_revised_edition,V1.4_20261204
+3A-V-0200,3A,7,3A-L24,第22课,读不完的大书,10,200,池塘,chí táng,蓄水的坑，通常比湖小,archived_revised_edition,V1.4_20261204
+3A-V-0201,3A,7,3A-L24,第22课,读不完的大书,11,201,秋高气爽,qiū gāo qì shuǎng,秋天天空高远、空气清爽,archived_revised_edition,V1.4_20261204
+3A-V-0202,3A,7,3A-L24,第22课,读不完的大书,12,202,倒映,dào yìng,物体的形象倒着映在水面等处,archived_revised_edition,V1.4_20261204
+3A-V-0203,3A,7,3A-L24,第22课,读不完的大书,13,203,游玩,yóu wán,游览、玩耍,archived_revised_edition,V1.4_20261204
+3A-V-0204,3A,7,3A-L24,第22课,读不完的大书,14,204,画册,huà cè,装订成册的图画集,archived_revised_edition,V1.4_20261204
+3A-V-0205,3A,7,3A-L24,第22课,读不完的大书,15,205,无穷,wú qióng,没有穷尽,archived_revised_edition,V1.4_20261204
+3A-V-0206,3A,7,3A-L24,第22课,读不完的大书,16,206,奥秘,ào mì,深奥而不易理解的秘密,archived_revised_edition,V1.4_20261204
+3A-V-0207,3A,7,3A-L24,第22课,读不完的大书,17,207,无尽,wú jìn,没有尽头,archived_revised_edition,V1.4_20261204
+3A-V-0208,3A,7,3A-L25,语文园地7,语文园地7,1,208,田螺,tián luó,一种常生活在淡水中的有螺旋形壳的软体动物,archived_revised_edition,V1.4_20261204
+3A-V-0209,3A,7,3A-L25,语文园地7,语文园地7,2,209,螃蟹,páng xiè,一种有硬壳、十条足、横着行走的甲壳动物,archived_revised_edition,V1.4_20261204
+3A-V-0210,3A,7,3A-L25,语文园地7,语文园地7,3,210,鲤鱼,lǐ yú,一种常见的淡水鱼,archived_revised_edition,V1.4_20261204
+3A-V-0211,3A,7,3A-L25,语文园地7,语文园地7,4,211,鲫鱼,jì yú,一种体形较侧扁的淡水鱼,archived_revised_edition,V1.4_20261204
+3A-V-0212,3A,7,3A-L25,语文园地7,语文园地7,5,212,鲨鱼,shā yú,主要生活在海洋中的一类软骨鱼,archived_revised_edition,V1.4_20261204
+3A-V-0213,3A,8,3A-L27,第24课,一定要争气,1,213,生物,shēng wù,有生命的物体，如动物、植物等,archived_revised_edition,V1.4_20261204
+3A-V-0214,3A,8,3A-L27,第24课,一定要争气,2,214,从事,cóng shì,投入某种活动或工作,archived_revised_edition,V1.4_20261204
+3A-V-0215,3A,8,3A-L27,第24课,一定要争气,3,215,成就,chéng jiù,本课指事业、研究等方面取得的成果,archived_revised_edition,V1.4_20261204
+3A-V-0216,3A,8,3A-L27,第24课,一定要争气,4,216,学期,xué qī,学校把一学年分成的教学阶段,archived_revised_edition,V1.4_20261204
+3A-V-0217,3A,8,3A-L27,第24课,一定要争气,5,217,考试,kǎo shì,用题目或实际操作检查知识、技能,archived_revised_edition,V1.4_20261204
+3A-V-0218,3A,8,3A-L27,第24课,一定要争气,6,218,平均,píng jūn,数量上均匀分配；文中指分数的平均值,archived_revised_edition,V1.4_20261204
+3A-V-0219,3A,8,3A-L27,第24课,一定要争气,7,219,再三,zài sān,一次又一次,archived_revised_edition,V1.4_20261204
+3A-V-0220,3A,8,3A-L27,第24课,一定要争气,8,220,同意,tóng yì,赞成、允许,archived_revised_edition,V1.4_20261204
+3A-V-0221,3A,8,3A-L27,第24课,一定要争气,9,221,难得,nán dé,不容易得到或遇到,archived_revised_edition,V1.4_20261204
+3A-V-0222,3A,8,3A-L27,第24课,一定要争气,10,222,值班,zhí bān,按规定轮流担任某项工作,archived_revised_edition,V1.4_20261204
+3A-V-0223,3A,8,3A-L27,第24课,一定要争气,11,223,努力,nǔ lì,把力量尽量用在某事上,archived_revised_edition,V1.4_20261204
+3A-V-0224,3A,8,3A-L27,第24课,一定要争气,12,224,满分,mǎn fēn,规定的最高分数,archived_revised_edition,V1.4_20261204
+3A-V-0225,3A,8,3A-L27,第24课,一定要争气,13,225,国家,guó jiā,有一定领土、人民和政府的政治共同体,archived_revised_edition,V1.4_20261204
+3A-V-0226,3A,8,3A-L27,第24课,一定要争气,14,226,地位,dì wèi,人或事物所处的位置、重要程度,archived_revised_edition,V1.4_20261204
+3A-V-0227,3A,8,3A-L27,第24课,一定要争气,15,227,环节,huán jié,相互联系的各部分中的一个,archived_revised_edition,V1.4_20261204
+3A-V-0228,3A,8,3A-L27,第24课,一定要争气,16,228,难度,nán dù,事情困难的程度,archived_revised_edition,V1.4_20261204
+3A-V-0229,3A,8,3A-L27,第24课,一定要争气,17,229,刻苦,kè kǔ,非常努力、不怕辛苦,archived_revised_edition,V1.4_20261204
+3A-V-0230,3A,8,3A-L27,第24课,一定要争气,18,230,兴奋,xīng fèn,精神振作、情绪激动,archived_revised_edition,V1.4_20261204
+3A-V-0231,3A,8,3A-L28,第25课,手术台就是阵地,1,231,手术台,shǒu shù tái,供病人接受手术的台子,archived_revised_edition,V1.4_20261204
+3A-V-0232,3A,8,3A-L28,第25课,手术台就是阵地,2,232,阵地,zhèn dì,作战时占据并进行战斗的地点,archived_revised_edition,V1.4_20261204
+3A-V-0233,3A,8,3A-L28,第25课,手术台就是阵地,3,233,战斗,zhàn dòu,敌对双方的武装冲突,archived_revised_edition,V1.4_20261204
+3A-V-0234,3A,8,3A-L28,第25课,手术台就是阵地,4,234,打响,dǎ xiǎng,开始射击；也可比喻行动正式开始,archived_revised_edition,V1.4_20261204
+3A-V-0235,3A,8,3A-L28,第25课,手术台就是阵地,5,235,当头一棒,dāng tóu yī bàng,迎面的一棍；本课比喻突然受到严重打击,archived_revised_edition,V1.4_20261204
+3A-V-0236,3A,8,3A-L28,第25课,手术台就是阵地,6,236,伤员,shāng yuán,受伤的人员，常指作战中受伤的人,archived_revised_edition,V1.4_20261204
+3A-V-0237,3A,8,3A-L28,第25课,手术台就是阵地,7,237,陆续,lù xù,先先后后，时断时续地发生,archived_revised_edition,V1.4_20261204
+3A-V-0238,3A,8,3A-L28,第25课,手术台就是阵地,8,238,血丝,xuè sī,细细的血迹；文中指眼睛里细小血管充血形成的红线,archived_revised_edition,V1.4_20261204
+3A-V-0239,3A,8,3A-L28,第25课,手术台就是阵地,9,239,匆匆,cōng cōng,急急忙忙的样子,archived_revised_edition,V1.4_20261204
+3A-V-0240,3A,8,3A-L28,第25课,手术台就是阵地,10,240,医生,yī shēng,给人诊断、治疗疾病的人,archived_revised_edition,V1.4_20261204
+3A-V-0241,3A,8,3A-L28,第25课,手术台就是阵地,11,241,转告,zhuǎn gào,把别人的话传达给另外的人,archived_revised_edition,V1.4_20261204
+3A-V-0242,3A,8,3A-L28,第25课,手术台就是阵地,12,242,赶忙,gǎn máng,赶紧、连忙,archived_revised_edition,V1.4_20261204
+3A-V-0243,3A,8,3A-L28,第25课,手术台就是阵地,13,243,迅速,xùn sù,速度很快,archived_revised_edition,V1.4_20261204
+3A-V-0244,3A,8,3A-L28,第25课,手术台就是阵地,14,244,争分夺秒,zhēng fēn duó miǎo,抓紧每一点时间,archived_revised_edition,V1.4_20261204
+3A-V-0245,3A,8,3A-L28,第25课,手术台就是阵地,15,245,连续,lián xù,一个接一个，没有中断,archived_revised_edition,V1.4_20261204
+3A-V-0246,3A,8,3A-L30,语文园地8,语文园地8,1,246,怒目圆睁,nù mù yuán zhēng,因为愤怒而把眼睛睁得很大,archived_revised_edition,V1.4_20261204
+3A-V-0247,3A,8,3A-L30,语文园地8,语文园地8,2,247,眨眼,zhǎ yǎn,眼皮很快地一开一闭,archived_revised_edition,V1.4_20261204
+3A-V-0248,3A,8,3A-L30,语文园地8,语文园地8,3,248,眼眶,yǎn kuàng,眼睛周围的部位,archived_revised_edition,V1.4_20261204
+3A-V-0249,3A,8,3A-L30,语文园地8,语文园地8,4,249,目瞪口呆,mù dèng kǒu dāi,睁大眼睛、说不出话，形容惊讶等神态,archived_revised_edition,V1.4_20261204
+3A-V-0250,3A,8,3A-L30,语文园地8,语文园地8,5,250,耳闻目睹,ěr wén mù dǔ,亲耳听到、亲眼看到,archived_revised_edition,V1.4_20261204
