@@ -16,8 +16,7 @@
     "daily_accumulation": 84,
     "poetry_reading": 10,
     "gardens": 84,
-    "columns": 356,
-    "review_rows": 236
+    "columns": 356
   },
   "source_fingerprints": {
     "十二册主资产.json": "dd7a79719201712f6bde328f1d925aae6a287c70a1be0010214e05eab2f55b25",
@@ -31,9 +30,10 @@
     "textbook_sentences_and_original_exercises",
     "page_numbers",
     "private_work_records",
-    "local_absolute_paths"
+    "local_absolute_paths",
+    "private_collaboration_candidates"
   ],
-  "review_layer": "separate_not_merged",
+  "review_layer": "private_not_published",
   "edition_statuses": {
     "1A": "archived_revised_edition",
     "1B": "archived_revised_edition",
