@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "如使用本数据，请按下列信息署名。"
+title: "小学语文识字与写字知识库（Primary Chinese Character KB）"
+authors:
+  - name: "吉娜教育 / Milo Ding"
+repository-code: "https://github.com/miloding/primary-chinese-kb"
+license: "CC-BY-NC-SA-4.0"
+date-released: "2026-12-09"

@@ -1,0 +1,51 @@
+{
+  "release": "v0.1.0",
+  "date": "2026-12-09",
+  "data_baseline": "V1.4_20261204",
+  "counts": {
+    "character_entries": 5661,
+    "recognition": 3161,
+    "writing": 2500,
+    "appendix_words": 2197,
+    "two_words": 5425,
+    "exceptions": 236,
+    "blue_entries": 161,
+    "glyphs": 3009,
+    "pronunciation_groups": 3171,
+    "required_recitations": 68,
+    "daily_accumulation": 84,
+    "poetry_reading": 10,
+    "gardens": 84,
+    "columns": 356,
+    "review_rows": 236
+  },
+  "source_fingerprints": {
+    "十二册主资产.json": "dd7a79719201712f6bde328f1d925aae6a287c70a1be0010214e05eab2f55b25",
+    "十二册背诵要求清单.json": "5a048dd633e0a75c2e3ba326dfed4447acd3fe1c40527f745ffdb25753faf5ff",
+    "逐册逐园地栏目清单.json": "006fd5b636100f74f98374aa2e43a2618327c41ee9b6ad068e9adea8b1795303"
+  },
+  "excluded": [
+    "textbook_pdfs",
+    "page_images",
+    "full_ocr",
+    "textbook_sentences_and_original_exercises",
+    "page_numbers",
+    "private_work_records",
+    "local_absolute_paths"
+  ],
+  "review_layer": "separate_not_merged",
+  "edition_statuses": {
+    "1A": "archived_revised_edition",
+    "1B": "archived_revised_edition",
+    "2A": "archived_revised_edition",
+    "2B": "archived_revised_edition",
+    "3A": "archived_revised_edition",
+    "3B": "archived_revised_edition",
+    "4A": "archived_revised_edition",
+    "4B": "early_version_pending_formal_comparison",
+    "5A": "archived_revised_edition",
+    "5B": "early_version_pending_formal_comparison",
+    "6A": "archived_revised_edition",
+    "6B": "early_version_pending_formal_comparison"
+  }
+}
