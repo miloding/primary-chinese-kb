@@ -1,0 +1,13 @@
+﻿book,display_name,grade,semester,recognition_entries,blue_entries,writing_entries,word_entries,two_word_entries,exception_entries,recitation_tasks,gardens,edition_status
+1A,一年级上册,1,上,284,4,100,0,377,7,10,8,archived_revised_edition
+1B,一年级下册,1,下,419,9,200,0,604,15,7,8,archived_revised_edition
+2A,二年级上册,2,上,482,22,250,236,718,14,5,8,archived_revised_edition
+2B,二年级下册,2,下,465,15,250,240,693,22,4,8,archived_revised_edition
+3A,三年级上册,3,上,277,27,250,250,519,8,5,7,archived_revised_edition
+3B,三年级下册,3,下,275,25,250,271,507,18,6,7,archived_revised_edition
+4A,四年级上册,4,上,265,15,250,220,499,16,5,7,archived_revised_edition
+4B,四年级下册,4,下,274,24,250,254,481,43,7,7,early_version_pending_formal_comparison
+5A,五年级上册,5,上,209,9,220,213,393,36,5,7,archived_revised_edition
+5B,五年级下册,5,下,211,11,180,157,350,41,5,6,early_version_pending_formal_comparison
+6A,六年级上册,6,上,0,0,180,215,170,10,5,7,archived_revised_edition
+6B,六年级下册,6,下,0,0,120,141,114,6,4,4,early_version_pending_formal_comparison
