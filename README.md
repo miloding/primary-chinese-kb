@@ -6,6 +6,8 @@
 
 > 本仓库不含教材 PDF、扫描件、页图、全文 OCR、原课文或原版音频。教材著作权归人民教育出版社及相关权利人所有，详见 [`NOTICE.md`](NOTICE.md)。
 
+> **配套英语资料**：小学到初中的英语词汇、语法、跨学段衔接与练习，见同一维护者的[小学到初中英语知识库](https://github.com/miloding/primary-to-junior-english-kb)。
+
 ## 这个仓库回答什么问题
 
 - 每册、每课的识字表和写字表分别有哪些字？
@@ -79,6 +81,12 @@ python3 scripts/validate.py
 ## 贡献与纠错
 
 请在 Issue 中写明文件、行或记录 ID、问题描述和可核对依据。维护者会先核对版本状态和原始证据，再决定是否修改。正式版 PDF 发布后，四下、五下、六下将建立独立差异记录，不直接覆盖早期版历史。
+
+## 相关知识库
+
+- **小学到初中英语知识库**：[https://github.com/miloding/primary-to-junior-english-kb](https://github.com/miloding/primary-to-junior-english-kb)
+  - 内容：按册、单元整理的英语词汇与语法，跨学段衔接、配套练习和用词检查工具。
+  - 两个仓库由 **吉娜教育 / Milo Ding** 维护，分别提供语文与英语资料；使用时请同时查看各自的版本状态、质量说明和许可证。
 
 ## 署名
 
